@@ -132,7 +132,7 @@ def collect_events():
 
         distance = VENUE_DISTANCES.get(venue)
 
-        if distance is None or distance > 3:
+        if distance is None or distance > 15:
             continue
 
         key = (artist, venue, event_date.isoformat(), time)
