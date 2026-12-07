@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:08:31.152392-06:00",
+  "updated": "2026-12-07T14:37:30.620831-06:00",
   "events": [
     {
       "venue": "The Venue",
@@ -202,16 +202,6 @@
       "website": "https://www.stcalliance.org/livemusic"
     },
     {
-      "venue": "RocHaus",
-      "artist": "Suburban Sound Syndicate",
-      "date": "2026-12-11",
-      "time": "Check venue for showtime",
-      "description": "Electronic music featuring multiple artists.",
-      "address": "96 W Main Street, West Dundee, IL 60118",
-      "distance": 12.44,
-      "website": "https://suburbansoundsyndicate.com/sss-018#heading-FbgEI0Xqr6"
-    },
-    {
       "venue": "Pollyanna Brewing & Distilling",
       "artist": "Matt Keen",
       "date": "2026-12-12",
@@ -340,16 +330,6 @@
       "address": "16 S Riverside Ave, St. Charles, IL 60174, USA",
       "distance": 0.49,
       "website": "https://www.stcalliance.org/livemusic"
-    },
-    {
-      "venue": "RocHaus",
-      "artist": "Mr. Blotto & Joe Marcinek’s Dead Funk Summit",
-      "date": "2026-12-12",
-      "time": "Check venue for showtime",
-      "description": "Live jam and funk music.",
-      "address": "96 W Main Street, West Dundee, IL 60118",
-      "distance": 12.44,
-      "website": "https://wl.eventim.us/event/mr-blotto-and-joe-marcineks-dead-funk-summit/712649?afflky=RochausEntertainment"
     },
     {
       "venue": "St. Charles Public Library",
