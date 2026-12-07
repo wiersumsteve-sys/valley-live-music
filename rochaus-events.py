@@ -2,7 +2,7 @@
 import requests
 from bs4 import BeautifulSoup
 
-SOURCE = "https://www.rochaus.com/shows-tickets/"
+SOURCE = "https://rochaus.com/shows-tickets/"
 
 response = requests.get(SOURCE, timeout=30)
 response.raise_for_status()
