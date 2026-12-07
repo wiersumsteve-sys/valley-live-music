@@ -5,21 +5,26 @@ on:
   schedule:
     - cron: '0 11 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - '.github/workflows/update-music.yml'
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
-  group: update-live-music
+  group: live-music
   cancel-in-progress: false
 
 jobs:
   update-music:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
 
     steps:
-
       - name: Download repository
         uses: actions/checkout@v4
 
@@ -28,21 +33,35 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install required packages
+      - name: Install packages
         run: pip install requests beautifulsoup4
 
-      - name: Collect live music events
+      - name: Collect live music
         run: python update-events.py
 
-      - name: Save updated music listings
+      - name: Save updated listings
         run: |
           git config user.name "Valley Music Bot"
           git config user.email "actions@users.noreply.github.com"
           git add music-events.json
-
-          if git diff --cached --quiet; then
-            echo "No changes to publish."
-          else
-            git commit -m "Update daily live music listings"
+          if ! git diff --cached --quiet; then
+            git commit -m "Update live music listings"
             git push
           fi
+
+      - name: Prepare website
+        run: |
+          mkdir -p public
+          cp index.html public/
+          cp music-events.json public/
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - name: Publish website
+        uses: actions/deploy-pages@v4
