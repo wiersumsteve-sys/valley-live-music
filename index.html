@@ -162,7 +162,7 @@ async function loadEvents() {
       .filter(event =>
         event.date >= today &&
         Number.isFinite(event.distance) &&
-        event.distance <= 3
+        event.distance <= 15
       )
       .sort((a, b) => a.date.localeCompare(b.date));
 
