@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-07T12:12:16.496820-06:00",
+  "updated": "2026-12-07T12:19:31.797875-06:00",
   "events": [
+    {
+      "venue": "The Venue",
+      "artist": "PETE ELLMAN BIG BAND with Dundee-Crown High School (2 Bands)",
+      "date": "2026-12-08",
+      "time": "6:30 PM",
+      "description": "Live big band jazz.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/pete-ellman-big-band-with-dundee-crown-high-school-2-bands-tickets-2001571884387?aff=odwdwdspacecraft"
+    },
     {
       "venue": "EvenFlow Music & Spirits",
       "artist": "Open Jam | Every Tuesday",
@@ -40,6 +50,16 @@
       "address": "302 W State St, Geneva, IL 60134",
       "distance": 2.18,
       "website": "https://www.evenflowmusic.com/shows/387384"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "Greg Koch and The Koch Marshall Trio",
+      "date": "2026-12-10",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Aurora.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/greg-koch-and-the-koch-marshall-trio-tickets-2003004912613?aff=odwdwdspacecraft"
     },
     {
       "venue": "McNally's Irish Pub & Kitchen",
@@ -120,6 +140,16 @@
       "address": "302 W State St, Geneva, IL 60134",
       "distance": 2.18,
       "website": "https://www.evenflowmusic.com/shows/391249"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "Gary Hoey's \"HO HO HOEY Rockin’ Holiday Tour\"",
+      "date": "2026-12-11",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Aurora.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/gary-hoeys-ho-ho-hoey-rockin-holiday-tour-tickets-1990176753243?aff=odwdwdspacecraft"
     },
     {
       "venue": "Club Arcada",
@@ -212,6 +242,16 @@
       "website": "https://www.evenflowmusic.com/shows/393120"
     },
     {
+      "venue": "The Venue",
+      "artist": "Kevin Presbrey (CD RELEASE SHOW)",
+      "date": "2026-12-12",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Aurora.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/kevin-presbrey-cd-release-show-tickets-2003709378690?aff=odwdwdspacecraft"
+    },
+    {
       "venue": "Club Arcada",
       "artist": "Ten Cat Swing",
       "date": "2026-12-12",
@@ -302,6 +342,26 @@
       "website": "https://www.sidecarsupperclub.com/events/2025/11/2/bluegrass-sunday-danmh-t2lf3-8nhe4-d7wjh-j6yfc-gwzby-wajfn-dh42f"
     },
     {
+      "venue": "The Venue",
+      "artist": "Album Covers presents ZZ Top - Fandango!",
+      "date": "2026-12-13",
+      "time": "7:00 PM",
+      "description": "Live music in downtown Aurora.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/album-covers-presents-zz-top-fandango-tickets-2001192092419?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "PETE ELLMAN BIG BAND with Youth Ensemble Of DuPage",
+      "date": "2026-12-15",
+      "time": "6:30 PM",
+      "description": "Live big band jazz.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/pete-ellman-big-band-with-youth-ensemble-of-dupage-tickets-2004483886263?aff=odwdwdspacecraft"
+    },
+    {
       "venue": "EvenFlow Music & Spirits",
       "artist": "Open Jam | Every Tuesday",
       "date": "2026-12-15",
@@ -310,6 +370,16 @@
       "address": "302 W State St, Geneva, IL 60134",
       "distance": 2.18,
       "website": "https://www.evenflowmusic.com/shows/387391"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "Roots & Thirds w Shawn Maxwell wsg Oswego High School Jazz Combo and more!",
+      "date": "2026-12-17",
+      "time": "7:00 PM",
+      "description": "Live jazz performance.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/roots-thirds-w-shawn-maxwell-wsg-oswego-high-school-jazz-combo-and-more-tickets-2002651277882?aff=odwdwdspacecraft"
     },
     {
       "venue": "Sidecar Supper Club & Beer Garden",
@@ -332,6 +402,16 @@
       "website": "https://www.evenflowmusic.com/shows/391260"
     },
     {
+      "venue": "The Venue",
+      "artist": "Second Hand News",
+      "date": "2026-12-18",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Aurora.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/second-hand-news-tickets-2003404155760?aff=odwdwdspacecraft"
+    },
+    {
       "venue": "EvenFlow Music & Spirits",
       "artist": "Tennessee Whiskey",
       "date": "2026-12-19",
@@ -350,6 +430,16 @@
       "address": "12 North River Street, Batavia, IL 60510",
       "distance": 4.78,
       "website": "https://www.sidecarsupperclub.com/events/2026/12/19/john-till"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "Pete Ellman Big Band's \"The 12 Grooves of Christmas\" WSG Angel Spiccia",
+      "date": "2026-12-20",
+      "time": "3:00 PM",
+      "description": "Live big band jazz.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/pete-ellman-big-bands-the-12-grooves-of-christmas-wsg-angel-spiccia-tickets-2003709899247?aff=odwdwdspacecraft"
     },
     {
       "venue": "Sidecar Supper Club & Beer Garden",
@@ -372,6 +462,26 @@
       "website": "https://www.evenflowmusic.com/shows/397025"
     },
     {
+      "venue": "The Venue",
+      "artist": "2ND SHOW ADDED! Pete Ellman Big Band's \"The 12 Grooves of Christmas\"",
+      "date": "2026-12-20",
+      "time": "7:00 PM",
+      "description": "Live big band jazz.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/2nd-show-added-pete-ellman-big-bands-the-12-grooves-of-christmas-tickets-2005780717119?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "Bill Scott Sheets - Celebration of Life Concert",
+      "date": "2026-12-21",
+      "time": "7:30 PM",
+      "description": "Live music in downtown Aurora.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/bill-scott-sheets-celebration-of-life-concert-tickets-2005477415937?aff=odwdwdspacecraft"
+    },
+    {
       "venue": "Sidecar Supper Club & Beer Garden",
       "artist": "Sing in the Holidays with Quarter Turn Quartet",
       "date": "2026-12-22",
@@ -380,6 +490,16 @@
       "address": "12 North River Street, Batavia, IL 60510",
       "distance": 4.78,
       "website": "https://www.sidecarsupperclub.com/events/2026/12/23/sing-in-the-holidays-with-quarter-turn-quartet"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "PETE ELLMAN BIG BAND with Glen Ellyn Big Band",
+      "date": "2026-12-22",
+      "time": "6:30 PM",
+      "description": "Live big band jazz.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/pete-ellman-big-band-with-glen-ellyn-big-band-tickets-2004484047746?aff=odwdwdspacecraft"
     },
     {
       "venue": "EvenFlow Music & Spirits",
@@ -422,6 +542,16 @@
       "website": "https://www.sidecarsupperclub.com/events/2025/11/2/bluegrass-sunday-danmh-t2lf3-8nhe4-d7wjh-j6yfc-gwzby-wajfn-xp65n"
     },
     {
+      "venue": "The Venue",
+      "artist": "Pat Bergeson & Annie Sellick",
+      "date": "2026-12-27",
+      "time": "7:00 PM",
+      "description": "Live music in downtown Aurora.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/pat-bergeson-annie-sellick-tickets-2003404399489?aff=odwdwdspacecraft"
+    },
+    {
       "venue": "EvenFlow Music & Spirits",
       "artist": "Open Jam | Every Tuesday",
       "date": "2026-12-29",
@@ -442,6 +572,16 @@
       "website": "https://www.evenflowmusic.com/shows/394351"
     },
     {
+      "venue": "The Venue",
+      "artist": "NYE with Toronzo Cannon - The 3Peat!",
+      "date": "2026-12-31",
+      "time": "9:30 PM",
+      "description": "Live music in downtown Aurora.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/nye-with-toronzo-cannon-the-3peat-tickets-2004012581578?aff=odwdwdspacecraft"
+    },
+    {
       "venue": "EvenFlow Music & Spirits",
       "artist": "Gallery",
       "date": "2027-01-02",
@@ -450,6 +590,26 @@
       "address": "302 W State St, Geneva, IL 60134",
       "distance": 2.18,
       "website": "https://www.evenflowmusic.com/shows/397014"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "ROCKS OFF - Rolling Stones Tribute",
+      "date": "2027-01-02",
+      "time": "8:00 PM",
+      "description": "Live tribute concert.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/rocks-off-rolling-stones-tribute-tickets-2005466174313?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "PETE ELLMAN BIG BAND with Brass Tracks Jazz Orchestra",
+      "date": "2027-01-05",
+      "time": "6:30 PM",
+      "description": "Live big band jazz.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/pete-ellman-big-band-with-brass-tracks-jazz-orchestra-tickets-2004484350652?aff=odwdwdspacecraft"
     },
     {
       "venue": "EvenFlow Music & Spirits",
