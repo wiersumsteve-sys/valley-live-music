@@ -29,6 +29,49 @@ h1 {
   margin-bottom: 25px;
 }
 
+.town-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-width: 1200px;
+  margin: 0 auto 15px;
+}
+
+.town-button {
+  background: white;
+  color: #24364a;
+  border: 2px solid #24364a;
+  border-radius: 6px;
+  padding: 11px 20px;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.town-button:hover {
+  background: #e8edf2;
+}
+
+.town-button.active {
+  background: #24364a;
+  color: white;
+}
+
+.town-button:focus-visible {
+  outline: 3px solid #a66b19;
+  outline-offset: 3px;
+}
+
+#event-count {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
 .music-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -106,6 +149,15 @@ a:hover {
   .music-grid {
     grid-template-columns: 1fr;
   }
+
+  .town-button {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+
+  .town-filters {
+    gap: 7px;
+  }
 }
 
 </style>
@@ -120,12 +172,23 @@ a:hover {
   Presented by The Valley 87.9
 </p>
 
+<div id="town-filters"
+     class="town-filters"
+     role="group"
+     aria-label="Filter music by town">
+</div>
+
+<p id="event-count" aria-live="polite"></p>
+
 <div id="music-grid" class="music-grid"></div>
 
 <p id="status" role="status">Loading music events...</p>
 <p id="updated"></p>
 
 <script>
+
+let allEvents = [];
+let selectedTown = "All Towns";
 
 function addText(parent, className, text) {
   const element = document.createElement("div");
@@ -135,9 +198,171 @@ function addText(parent, className, text) {
   return element;
 }
 
-async function loadEvents() {
+function getTown(address) {
+
+  const match = String(address || "").match(
+    /,\s*([^,]+),\s*(?:IL|Illinois)\b/i
+  );
+
+  if (!match) {
+    return "Other";
+  }
+
+  const town = match[1].trim();
+
+  if (/^(st\.?|saint)\s+charles$/i.test(town)) {
+    return "St. Charles";
+  }
+
+  return town.replace(/\b\w/g,
+    letter => letter.toUpperCase()
+  );
+}
+
+function buildTownButtons() {
+
+  const container =
+    document.getElementById("town-filters");
+
+  const towns = [...new Set(
+    allEvents.map(event => getTown(event.address))
+  )];
+
+  towns.sort((a, b) => {
+
+    if (a === b) return 0;
+    if (a === "St. Charles") return -1;
+    if (b === "St. Charles") return 1;
+    if (a === "Other") return 1;
+    if (b === "Other") return -1;
+
+    return a.localeCompare(b);
+
+  });
+
+  towns.unshift("All Towns");
+
+  if (!towns.includes(selectedTown)) {
+    selectedTown = "All Towns";
+  }
+
+  container.replaceChildren();
+
+  towns.forEach(town => {
+
+    const button = document.createElement("button");
+
+    button.type = "button";
+    button.className = "town-button";
+    button.textContent = town;
+
+    button.classList.toggle(
+      "active", town === selectedTown
+    );
+
+    button.setAttribute(
+      "aria-pressed",
+      String(town === selectedTown)
+    );
+
+    button.addEventListener("click", () => {
+
+      selectedTown = town;
+
+      container.querySelectorAll("button")
+        .forEach(item => {
+
+          const active =
+            item.textContent === selectedTown;
+
+          item.classList.toggle("active", active);
+
+          item.setAttribute(
+            "aria-pressed", String(active)
+          );
+
+        });
+
+      renderEvents();
+
+    });
+
+    container.appendChild(button);
+
+  });
+
+}
+
+function renderEvents() {
 
   const grid = document.getElementById("music-grid");
+  const status = document.getElementById("status");
+  const count = document.getElementById("event-count");
+
+  const events = selectedTown === "All Towns"
+    ? allEvents
+    : allEvents.filter(event =>
+        getTown(event.address) === selectedTown
+      );
+
+  grid.replaceChildren();
+
+  count.textContent =
+    "Showing " + events.length + " of " +
+    allEvents.length + " upcoming performances";
+
+  status.textContent = events.length
+    ? ""
+    : "No upcoming performances currently listed.";
+
+  events.forEach(event => {
+
+    const tile = document.createElement("article");
+    tile.className = "music-tile";
+
+    addText(tile, "venue", event.venue);
+
+    const content = document.createElement("div");
+    content.className = "content";
+
+    addText(content, "artist", event.artist);
+
+    const date = new Date(
+      event.date + "T12:00:00"
+    ).toLocaleDateString("en-US", {
+      weekday: "long",
+      month: "long",
+      day: "numeric"
+    });
+
+    addText(content, "date",
+      date + " | " + (event.time || "Time TBD")
+    );
+
+    addText(content, "description", event.description);
+    addText(content, "address", event.address);
+
+    if (event.website &&
+        /^https?:\/\//i.test(event.website)) {
+
+      const link = document.createElement("a");
+      link.href = event.website;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = "More Information \u2192";
+      content.appendChild(link);
+
+    }
+
+    tile.appendChild(content);
+    grid.appendChild(tile);
+
+  });
+
+}
+
+async function loadEvents() {
+
   const status = document.getElementById("status");
 
   try {
@@ -158,7 +383,7 @@ async function loadEvents() {
       { timeZone: "America/Chicago" }
     );
 
-    const events = data.events
+    allEvents = data.events
       .filter(event =>
         event.date >= today &&
         Number.isFinite(event.distance) &&
@@ -166,55 +391,8 @@ async function loadEvents() {
       )
       .sort((a, b) => a.date.localeCompare(b.date));
 
-    grid.replaceChildren();
-
-    status.textContent = events.length
-      ? ""
-      : "No upcoming performances currently listed.";
-
-    events.forEach(event => {
-
-      const tile = document.createElement("article");
-      tile.className = "music-tile";
-
-      addText(tile, "venue", event.venue);
-
-      const content = document.createElement("div");
-      content.className = "content";
-
-      addText(content, "artist", event.artist);
-
-      const date = new Date(
-        event.date + "T12:00:00"
-      ).toLocaleDateString("en-US", {
-        weekday: "long",
-        month: "long",
-        day: "numeric"
-      });
-
-      addText(content, "date",
-        date + " | " + (event.time || "Time TBD")
-      );
-
-      addText(content, "description", event.description);
-      addText(content, "address", event.address);
-
-      if (event.website &&
-          /^https?:\/\//i.test(event.website)) {
-
-        const link = document.createElement("a");
-        link.href = event.website;
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
-        link.textContent = "More Information \u2192";
-        content.appendChild(link);
-
-      }
-
-      tile.appendChild(content);
-      grid.appendChild(tile);
-
-    });
+    buildTownButtons();
+    renderEvents();
 
     document.getElementById("updated").textContent =
       data.updated
@@ -227,8 +405,9 @@ async function loadEvents() {
 
   } catch (error) {
 
-    status.textContent =
-      "Music listings are currently unavailable.";
+    status.textContent = allEvents.length
+      ? "Unable to refresh. Showing previously loaded listings."
+      : "Music listings are currently unavailable.";
 
   }
 
@@ -243,4 +422,3 @@ setInterval(loadEvents, 3600000);
 
 </body>
 </html>
-
