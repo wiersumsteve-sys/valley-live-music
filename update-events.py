@@ -381,7 +381,27 @@ if __name__ == "__main__":
     except Exception as error:
         print(f"Aurora collection warning: {error}")
 
+    
+    try:
+        import runpy
+
+        rochaus = runpy.run_path("rochaus-events.py")
+
+        rochaus_events = rochaus[
+            "collect_rochaus_events"
+        ]()
+
+        events.extend(rochaus_events)
+
+        print(
+            f"Added {len(rochaus_events)} RocHaus events."
+        )
+
+    except Exception as error:
+        print(f"RocHaus collection warning: {error}")
+
     unique = {}
+
 
 
 
