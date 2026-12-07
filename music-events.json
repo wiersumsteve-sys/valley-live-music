@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T12:56:10.481263-06:00",
+  "updated": "2026-12-07T13:36:56.917922-06:00",
   "events": [
     {
       "venue": "The Venue",
@@ -170,6 +170,16 @@
       "address": "12 North River Street, Batavia, IL 60510",
       "distance": 4.78,
       "website": "https://www.sidecarsupperclub.com/events/2026/12/11/pickled-ginger"
+    },
+    {
+      "venue": "Pollyanna Brewing & Distilling",
+      "artist": "Matt Keen",
+      "date": "2026-12-12",
+      "time": "12:30 PM - 3:30 PM",
+      "description": "Live music at Pollyanna Brewing & Distilling.",
+      "address": "106 S Riverside Ave, St. Charles, IL 60174, USA",
+      "distance": 0.52,
+      "website": "https://www.stcalliance.org/livemusic"
     },
     {
       "venue": "93 Octane Brewery",
