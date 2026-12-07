@@ -1,5 +1,225 @@
-
 {
-  "updated": null,
-  "events": []
+  "updated": "2026-12-07T10:43:29.786803-06:00",
+  "events": [
+    {
+      "venue": "93 Octane Brewery",
+      "artist": "Live Music",
+      "date": "2026-12-09",
+      "time": "6:00 PM - 9:00 PM",
+      "description": "Live music at 93 Octane Brewery.",
+      "address": "1825 Lincoln Hwy, St. Charles, IL 60174, USA",
+      "distance": 1.95,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Rox City Grill",
+      "artist": "Peter Miletic",
+      "date": "2026-12-11",
+      "time": "8:00 PM - 11:00 PM",
+      "description": "Live music at Rox City Grill.",
+      "address": "100 W Main St, St. Charles, IL 60174, USA",
+      "distance": 0.58,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "McNally's Irish Pub & Kitchen",
+      "artist": "Damien Aherne",
+      "date": "2026-12-11",
+      "time": "6:00 PM",
+      "description": "Live music at McNally's Irish Pub & Kitchen.",
+      "address": "109 W Main St, St. Charles, IL 60174, USA",
+      "distance": 0.57,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Brother Chimp Brewing",
+      "artist": "Matt Keen",
+      "date": "2026-12-11",
+      "time": "7:00 PM - 9:00 PM",
+      "description": "Live music at Brother Chimp Brewing.",
+      "address": "303 N 4th St Ste A, St. Charles, IL 60174, USA",
+      "distance": 0.65,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "La Za'Za' Trattoria",
+      "artist": "Live Music",
+      "date": "2026-12-11",
+      "time": "7:30 PM - 10:30 PM",
+      "description": "Live music at La Za'Za' Trattoria.",
+      "address": "5 S 1st St, St. Charles, IL 60174, USA",
+      "distance": 0.56,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Arcada Theatre",
+      "artist": "The Oak Ridge Boys Christmas Show",
+      "date": "2026-12-11",
+      "time": "8:00 PM",
+      "description": "Live music at Arcada Theatre.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Rock 'N Ravioli",
+      "artist": "Live Blues with Luke Repass",
+      "date": "2026-12-11",
+      "time": "8:00 PM",
+      "description": "Live music at Rock 'N Ravioli.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Rox City Grill",
+      "artist": "Johnny Burnett",
+      "date": "2026-12-11",
+      "time": "8:00 PM - 11:00 PM",
+      "description": "Live music at Rox City Grill.",
+      "address": "100 W Main St, St. Charles, IL 60174, USA",
+      "distance": 0.58,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Club Arcada",
+      "artist": "Rosie & The Rivets",
+      "date": "2026-12-11",
+      "time": "8:30 PM",
+      "description": "Live music at Club Arcada.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "93 Octane Brewery",
+      "artist": "Live Music",
+      "date": "2026-12-12",
+      "time": "1:00 PM - 4:00 PM",
+      "description": "Live music at 93 Octane Brewery.",
+      "address": "1825 Lincoln Hwy, St. Charles, IL 60174, USA",
+      "distance": 1.95,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "The Wine Exchange",
+      "artist": "Bella Moon",
+      "date": "2026-12-12",
+      "time": "6:00 PM - 9:00 PM",
+      "description": "Live music at The Wine Exchange.",
+      "address": "1 Illinois St #140, St. Charles, IL 60174, USA",
+      "distance": 0.6,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Arcada Theatre",
+      "artist": "Zepparella - All Female Tribute to Led Zeppelin",
+      "date": "2026-12-12",
+      "time": "7:00 PM - 9:00 PM",
+      "description": "Live music at Arcada Theatre.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Brother Chimp Brewing",
+      "artist": "Jack Byron",
+      "date": "2026-12-12",
+      "time": "7:00 PM - 9:00 PM",
+      "description": "Live music at Brother Chimp Brewing.",
+      "address": "303 N 4th St Ste A, St. Charles, IL 60174, USA",
+      "distance": 0.65,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Arcada Theatre",
+      "artist": "Top of the World...A Carpenter's Tribute - Holiday Show",
+      "date": "2026-12-12",
+      "time": "8:00 PM",
+      "description": "Live music at Arcada Theatre.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Rox City Grill",
+      "artist": "Chuck Show on the Road",
+      "date": "2026-12-12",
+      "time": "8:00 PM - 11:00 PM",
+      "description": "Live music at Rox City Grill.",
+      "address": "100 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.47,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Club Arcada",
+      "artist": "Ten Cat Swing",
+      "date": "2026-12-12",
+      "time": "8:30 PM",
+      "description": "Live music at Club Arcada.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Rock 'N Ravioli",
+      "artist": "Ebony & Ivory - Dueling Pianos",
+      "date": "2026-12-12",
+      "time": "8:30 PM",
+      "description": "Live music at Rock 'N Ravioli.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "St. Charles Public Library",
+      "artist": "Elgin Youth Symphony Orchestra: Hanson String Quartet",
+      "date": "2026-12-13",
+      "time": "2:00 PM - 3:00 PM",
+      "description": "Live music at St. Charles Public Library.",
+      "address": "1 S 6th Ave, St. Charles, IL 60174, USA",
+      "distance": 0.39,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Hunt House Creative Arts Center",
+      "artist": "Elgin Community College Jazz Combos",
+      "date": "2026-12-13",
+      "time": "2:00 PM - 4:00 PM",
+      "description": "Live music at Hunt House Creative Arts Center.",
+      "address": "113 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.47,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Arcada Theatre",
+      "artist": "The Bronx Wanderers",
+      "date": "2026-12-13",
+      "time": "3:00 PM",
+      "description": "Live music at Arcada Theatre.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "McNally's Irish Pub & Kitchen",
+      "artist": "Going West",
+      "date": "2026-12-13",
+      "time": "4:00 PM - 7:00 PM",
+      "description": "Live music at McNally's Irish Pub & Kitchen.",
+      "address": "109 W Main St, St. Charles, IL 60174, USA",
+      "distance": 0.57,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Club Arcada",
+      "artist": "Songs of Sinatra with Sammy Incrocci",
+      "date": "2026-12-13",
+      "time": "4:00 PM - 7:30 PM",
+      "description": "Live music at Club Arcada.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    }
+  ]
 }
