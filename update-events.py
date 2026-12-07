@@ -322,9 +322,52 @@ def collect_events():
 
 if __name__ == "__main__":
 
+
     events = collect_events()
 
+    try:
+        import runpy
+
+        regional = runpy.run_path("regional-events.py")
+
+        regional_events = regional[
+            "collect_regional_events"
+        ]()
+
+        events.extend(regional_events)
+
+        print(
+            f"Added {len(regional_events)} regional events."
+        )
+
+    except Exception as error:
+        print(f"Regional collection warning: {error}")
+
+    unique = {}
+
+    for event in events:
+        key = (
+            event["venue"].strip().casefold(),
+            event["artist"].strip().casefold(),
+            event["date"],
+            event["time"]
+        )
+        unique[key] = event
+
+    events = list(unique.values())
+
+    def sort_key(event):
+        try:
+            start_time = event["time"].split("-")[0].strip()
+            parsed = datetime.strptime(start_time, "%I:%M %p")
+            return (event["date"], parsed.hour, parsed.minute)
+        except ValueError:
+            return (event["date"], 23, 59)
+
+    events.sort(key=sort_key)
+
     if not events:
+
 
         raise RuntimeError(
             "No verified events collected. "
