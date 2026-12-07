@@ -1,0 +1,25 @@
+
+name: Test RiverEdge Music
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test-riveredge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Download repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install packages
+        run: pip install requests beautifulsoup4
+
+      - name: Inspect RiverEdge calendar
+        run: python riveredge-events.py
