@@ -1,1 +1,246 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>The Valley 87.9 - Live & Local</title>
+
+<style>
+
+body {
+  font-family: Arial, sans-serif;
+  background: transparent;
+  margin: 0;
+  padding: 15px;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  color: #24364a;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.music-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.music-tile {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.venue {
+  background: #24364a;
+  color: white;
+  padding: 15px;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.content {
+  padding: 18px;
+}
+
+.artist {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.date {
+  color: #a66b19;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.description {
+  line-height: 1.5;
+  font-size: 15px;
+}
+
+.address {
+  font-size: 13px;
+  color: #666;
+}
+
+a {
+  color: #245b9e;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+#updated, #status {
+  text-align: center;
+  color: #777;
+  font-size: 13px;
+  margin-top: 25px;
+}
+
+@media (max-width: 900px) {
+  .music-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .music-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>&#9835; LIVE &amp; LOCAL</h1>
+
+<p class="subtitle">
+  Your guide to live music around St. Charles<br>
+  Presented by The Valley 87.9
+</p>
+
+<div id="music-grid" class="music-grid"></div>
+
+<p id="status" role="status">Loading music events...</p>
+<p id="updated"></p>
+
+<script>
+
+function addText(parent, className, text) {
+  const element = document.createElement("div");
+  element.className = className;
+  element.textContent = text || "";
+  parent.appendChild(element);
+  return element;
+}
+
+async function loadEvents() {
+
+  const grid = document.getElementById("music-grid");
+  const status = document.getElementById("status");
+
+  try {
+
+    const response = await fetch(
+      "./music-events.json",
+      { cache: "no-store" }
+    );
+
+    if (!response.ok) {
+      throw new Error("Event feed unavailable");
+    }
+
+    const data = await response.json();
+
+    const today = new Date().toLocaleDateString(
+      "sv-SE",
+      { timeZone: "America/Chicago" }
+    );
+
+    const events = data.events
+      .filter(event =>
+        event.date >= today &&
+        Number.isFinite(event.distance) &&
+        event.distance <= 3
+      )
+      .sort((a, b) => a.date.localeCompare(b.date));
+
+    grid.replaceChildren();
+
+    status.textContent = events.length
+      ? ""
+      : "No upcoming performances currently listed.";
+
+    events.forEach(event => {
+
+      const tile = document.createElement("article");
+      tile.className = "music-tile";
+
+      addText(tile, "venue", event.venue);
+
+      const content = document.createElement("div");
+      content.className = "content";
+
+      addText(content, "artist", event.artist);
+
+      const date = new Date(
+        event.date + "T12:00:00"
+      ).toLocaleDateString("en-US", {
+        weekday: "long",
+        month: "long",
+        day: "numeric"
+      });
+
+      addText(content, "date",
+        date + " | " + (event.time || "Time TBD")
+      );
+
+      addText(content, "description", event.description);
+      addText(content, "address", event.address);
+
+      if (event.website &&
+          /^https?:\/\//i.test(event.website)) {
+
+        const link = document.createElement("a");
+        link.href = event.website;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "More Information \u2192";
+        content.appendChild(link);
+
+      }
+
+      tile.appendChild(content);
+      grid.appendChild(tile);
+
+    });
+
+    document.getElementById("updated").textContent =
+      data.updated
+        ? "Last updated: " + new Date(
+            data.updated
+          ).toLocaleString("en-US", {
+            timeZone: "America/Chicago"
+          }) + " CT"
+        : "";
+
+  } catch (error) {
+
+    status.textContent =
+      "Music listings are currently unavailable.";
+
+  }
+
+}
+
+loadEvents();
+
+// Check for refreshed listings every hour.
+setInterval(loadEvents, 3600000);
+
+</script>
+
+</body>
+</html>
+
