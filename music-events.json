@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-07T10:44:05.299842-06:00",
+  "updated": "2026-12-07T11:25:19.589928-06:00",
   "events": [
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Open Jam | Every Tuesday",
+      "date": "2026-12-08",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Geneva.",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/387390"
+    },
     {
       "venue": "93 Octane Brewery",
       "artist": "Live Music",
@@ -12,14 +22,14 @@
       "website": "https://www.stcalliance.org/livemusic"
     },
     {
-      "venue": "Rox City Grill",
-      "artist": "Peter Miletic",
-      "date": "2026-12-11",
-      "time": "8:00 PM - 11:00 PM",
-      "description": "Live music at Rox City Grill.",
-      "address": "100 W Main St, St. Charles, IL 60174, USA",
-      "distance": 0.58,
-      "website": "https://www.stcalliance.org/livemusic"
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "PBJ",
+      "date": "2026-12-10",
+      "time": "8:00 PM",
+      "description": "Classic Vinyl Hits | Every 2nd & 4th Thursday",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/387384"
     },
     {
       "venue": "McNally's Irish Pub & Kitchen",
@@ -52,6 +62,16 @@
       "website": "https://www.stcalliance.org/livemusic"
     },
     {
+      "venue": "Rox City Grill",
+      "artist": "Peter Miletic",
+      "date": "2026-12-11",
+      "time": "8:00 PM - 11:00 PM",
+      "description": "Live music at Rox City Grill.",
+      "address": "100 W Main St, St. Charles, IL 60174, USA",
+      "distance": 0.58,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
       "venue": "Arcada Theatre",
       "artist": "The Oak Ridge Boys Christmas Show",
       "date": "2026-12-11",
@@ -80,6 +100,16 @@
       "address": "100 W Main St, St. Charles, IL 60174, USA",
       "distance": 0.58,
       "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Hairbanger's Ball",
+      "date": "2026-12-11",
+      "time": "8:00 PM",
+      "description": "'80s Hair Rock Tribute",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/391249"
     },
     {
       "venue": "Club Arcada",
@@ -152,6 +182,16 @@
       "website": "https://www.stcalliance.org/livemusic"
     },
     {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "This End Up",
+      "date": "2026-12-12",
+      "time": "8:00 PM",
+      "description": "Today's Top Hits, Pop, Rock and Country",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/393120"
+    },
+    {
       "venue": "Club Arcada",
       "artist": "Ten Cat Swing",
       "date": "2026-12-12",
@@ -220,6 +260,96 @@
       "address": "105 E Main St, St. Charles, IL 60174, USA",
       "distance": 0.48,
       "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Open Jam | Every Tuesday",
+      "date": "2026-12-15",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Geneva.",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/387391"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Mike and Joe",
+      "date": "2026-12-18",
+      "time": "8:00 PM",
+      "description": "Popular Rock",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/391260"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Tennessee Whiskey",
+      "date": "2026-12-19",
+      "time": "8:00 PM",
+      "description": "Chris Stapleton Tribute",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/394202"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Hunt House",
+      "date": "2026-12-20",
+      "time": "5:00 PM",
+      "description": "Transient, Leslie Hunt Band, Cut the Wires",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/397025"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Open Jam | Every Tuesday",
+      "date": "2026-12-22",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Geneva.",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/387392"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Open Jam | Every Tuesday",
+      "date": "2026-12-29",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Geneva.",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/387393"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "The Boy Band Night + '90s Pop Nation",
+      "date": "2026-12-31",
+      "time": "9:00 PM",
+      "description": "NEW YEARS EVE PARTY!",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/394351"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Gallery",
+      "date": "2027-01-02",
+      "time": "8:00 PM",
+      "description": "Classic Rock Deep Cuts",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/397014"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Open Jam | Every Tuesday",
+      "date": "2027-01-05",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Geneva.",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/396570"
     }
   ]
 }
