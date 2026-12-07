@@ -1,0 +1,48 @@
+
+name: Update Live Music Listings
+
+on:
+  schedule:
+    - cron: '0 11 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-live-music
+  cancel-in-progress: false
+
+jobs:
+  update-music:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+
+      - name: Download repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install required packages
+        run: pip install requests beautifulsoup4
+
+      - name: Collect live music events
+        run: python update-events.py
+
+      - name: Save updated music listings
+        run: |
+          git config user.name "Valley Music Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add music-events.json
+
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+          else
+            git commit -m "Update daily live music listings"
+            git push
+          fi
