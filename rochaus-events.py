@@ -1,6 +1,7 @@
 
 import requests
 from bs4 import BeautifulSoup
+from urllib.parse import urljoin
 
 SOURCE = "https://rochaus.com/shows-tickets/"
 
@@ -9,28 +10,26 @@ response.raise_for_status()
 
 soup = BeautifulSoup(response.text, "html.parser")
 
-print("RocHaus ticket page:", response.status_code)
-
-print("\n--- CALENDAR TEXT ---")
-print(soup.get_text(separator="\n", strip=True)[:15000])
+print("RocHaus website:", response.status_code)
 
 print("\n--- TICKET LINKS ---")
 
 for link in soup.find_all("a", href=True):
     text = link.get_text(" ", strip=True)
-    if text:
-        print(text, link["href"])
+
+    if "ticket" in text.lower():
+        print(text, urljoin(SOURCE, link["href"]))
+
+print("\n--- EVENT HTML ---")
+
+for element in soup.find_all(
+    string=lambda s: s and "Suburban Sound Syndicate" in s
+):
+    print(str(element.parent.parent.parent)[:10000])
 
 print("\n--- EMBEDDED CALENDARS ---")
 
 for frame in soup.find_all("iframe"):
     print(str(frame))
 
-print("\n--- STRUCTURED DATA ---")
-
-for script in soup.find_all(
-    "script", type="application/ld+json"
-):
-    print(script.get_text()[:15000])
-
-print("\nRocHaus ticket inspection complete.")
+print("\nRocHaus inspection complete.")
