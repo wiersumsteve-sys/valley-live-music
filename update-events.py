@@ -130,10 +130,21 @@ def collect_events():
         if not today <= event_date <= today + timedelta(days=30):
             continue
 
-        distance = VENUE_DISTANCES.get(venue)
+     distance = VENUE_DISTANCES.get(venue)
 
-        if distance is None or distance > 15:
-            continue
+print(
+    f"Found: {artist} | {venue} | "
+    f"{address} | {event_date} | {time}",
+    flush=True
+)
+
+if distance is None:
+    print(f"Distance not verified: {venue}", flush=True)
+    continue
+
+if distance > 15:
+    print(f"Outside search radius: {venue}", flush=True)
+    continue
 
         key = (artist, venue, event_date.isoformat(), time)
 
