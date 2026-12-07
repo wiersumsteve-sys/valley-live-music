@@ -1,6 +1,7 @@
 
 import json
 import re
+import math
 import requests
 from bs4 import BeautifulSoup
 from datetime import datetime, timedelta
@@ -9,50 +10,164 @@ from pathlib import Path
 
 SOURCE = "https://www.stcalliance.org/livemusic"
 OUTPUT = Path("music-events.json")
+
+ZIP_CODE = "60174"
+RADIUS = 15
+DAYS_AHEAD = 30
+
 TZ = ZoneInfo("America/Chicago")
 
-# Venue distances must be verified before publication.
-# Add verified distances from the center of ZIP 60174 here.
-VENUE_DISTANCES = {}
+session = requests.Session()
+session.headers.update({
+    "User-Agent": "Valley879-LiveMusic/1.0"
+})
+
+location_cache = {}
+
+WEEKDAYS = [
+    "Monday", "Tuesday", "Wednesday",
+    "Thursday", "Friday", "Saturday", "Sunday"
+]
+
+
+def get_zip_center():
+
+    response = session.get(
+        f"https://api.zippopotam.us/us/{ZIP_CODE}",
+        timeout=30
+    )
+
+    response.raise_for_status()
+
+    place = response.json()["places"][0]
+
+    return (
+        float(place["latitude"]),
+        float(place["longitude"])
+    )
+
+
+def geocode_address(address):
+
+    if address in location_cache:
+        return location_cache[address]
+
+    clean_address = re.sub(
+        r",?\s*USA$",
+        "",
+        address,
+        flags=re.IGNORECASE
+    )
+
+    clean_address = re.sub(
+        r"\s+(?:Ste|Suite|Unit|#)\s*[\w-]+",
+        "",
+        clean_address,
+        flags=re.IGNORECASE
+    )
+
+    try:
+
+        response = session.get(
+            "https://geocoding.geo.census.gov/"
+            "geocoder/locations/onelineaddress",
+            params={
+                "address": clean_address,
+                "benchmark": "Public_AR_Current",
+                "format": "json"
+            },
+            timeout=20
+        )
+
+        response.raise_for_status()
+
+        matches = response.json()[
+            "result"
+        ]["addressMatches"]
+
+        if not matches:
+            print(f"Address not found: {address}")
+            location_cache[address] = None
+            return None
+
+        coordinates = matches[0]["coordinates"]
+
+        result = (
+            float(coordinates["y"]),
+            float(coordinates["x"])
+        )
+
+        location_cache[address] = result
+
+        return result
+
+    except Exception as error:
+
+        print(f"Geocoding error: {address}: {error}")
+        return None
+
+
+def distance_miles(point1, point2):
+
+    lat1, lon1 = map(math.radians, point1)
+    lat2, lon2 = map(math.radians, point2)
+
+    dlat = lat2 - lat1
+    dlon = lon2 - lon1
+
+    a = (
+        math.sin(dlat / 2) ** 2
+        + math.cos(lat1)
+        * math.cos(lat2)
+        * math.sin(dlon / 2) ** 2
+    )
+
+    return 3958.8 * 2 * math.asin(
+        min(1, math.sqrt(a))
+    )
+
 
 def collect_events():
 
-    response = requests.get(
-        SOURCE,
-        timeout=30,
-        headers={
-            "User-Agent": "Valley879-LiveMusic/1.0"
-        }
-    )
+    today = datetime.now(TZ).date()
+
+    center = get_zip_center()
+
+    print(f"ZIP center: {center}")
+    print(f"Search radius: {RADIUS} miles")
+
+    response = session.get(SOURCE, timeout=30)
     response.raise_for_status()
 
     soup = BeautifulSoup(response.text, "html.parser")
 
     lines = [
-        line.strip()
+        re.sub(r"\s+", " ", line).strip()
         for line in soup.stripped_strings
         if line.strip()
     ]
 
-    today = datetime.now(TZ).date()
+    print(f"Downloaded {len(lines)} text elements")
 
-    # Identify the date range in the weekly schedule.
     pattern = (
         r"([A-Za-z]+)\s+(\d+)(?:st|nd|rd|th)?"
-        r"\s*[-–]\s*"
+        r"\s*[-–—]\s*"
         r"([A-Za-z]+)\s+(\d+)(?:st|nd|rd|th)?"
     )
 
     match = re.search(pattern, " ".join(lines))
 
     if not match:
-        raise RuntimeError("Weekly date range not found")
+        raise RuntimeError(
+            "Could not find weekly calendar dates."
+        )
 
     month, day, end_month, end_day = match.groups()
 
     candidates = [
         datetime.strptime(
-            f"{month} {day} {year}", "%B %d %Y"
+            f"{month} {day} {year}",
+            "%B %d %Y"
         ).date()
         for year in [
             today.year - 1,
@@ -74,38 +189,63 @@ def collect_events():
     if end < start:
         end = end.replace(year=end.year + 1)
 
-    events = []
-    event_date = None
-    seen = set()
+    if (end - start).days > 14:
+        raise RuntimeError("Unexpected calendar range")
 
-    weekdays = [
-        "Monday", "Tuesday", "Wednesday",
-        "Thursday", "Friday", "Saturday", "Sunday"
-    ]
+    print(f"Calendar dates: {start} through {end}")
+
+    events = []
+    seen = set()
+    event_date = None
+
+    address_pattern = re.compile(
+        r"\bIL\s+\d{5}\b",
+        re.IGNORECASE
+    )
+
+    time_pattern = re.compile(
+        r"^\d{1,2}(?::\d{2})?\s*[AP]\.?M\.?",
+        re.IGNORECASE
+    )
 
     for i, line in enumerate(lines):
 
-        if line in weekdays:
+        heading = re.fullmatch(
+            r"(Monday|Tuesday|Wednesday|Thursday|"
+            r"Friday|Saturday|Sunday)"
+            r"(?:\s+Performances)?",
+            line,
+            re.IGNORECASE
+        )
+
+        if heading:
+
+            weekday = heading.group(1).capitalize()
+
             event_date = next(
                 (
                     start + timedelta(days=n)
-                    for n in range((end - start).days + 1)
+                    for n in range(
+                        (end - start).days + 1
+                    )
                     if (
                         start + timedelta(days=n)
-                    ).strftime("%A") == line
+                    ).strftime("%A") == weekday
                 ),
                 None
             )
 
-        if not event_date or i < 2:
             continue
 
-        if not re.search(
-            r"\bIL\s+60\d{3}\b", line
-        ):
+        if not address_pattern.search(line):
             continue
 
-        if i + 1 >= len(lines):
+        print(f"Address detected: {line}")
+
+        if event_date is None:
+            continue
+
+        if i < 2 or i + 1 >= len(lines):
             continue
 
         artist = lines[i - 2]
@@ -113,11 +253,8 @@ def collect_events():
         address = line
         time = lines[i + 1]
 
-        if not re.match(
-            r"\d{1,2}:\d{2}\s*[AP]M",
-            time,
-            re.IGNORECASE
-        ):
+        if not time_pattern.match(time):
+            print(f"Unrecognized time: {time}")
             continue
 
         if re.search(
@@ -127,26 +264,38 @@ def collect_events():
         ):
             continue
 
-        if not today <= event_date <= today + timedelta(days=30):
+        if not (
+            today <= event_date
+            <= today + timedelta(days=DAYS_AHEAD)
+        ):
             continue
 
-     distance = VENUE_DISTANCES.get(venue)
+        print(
+            f"Found: {artist} | {venue} | "
+            f"{event_date} | {time}"
+        )
 
-print(
-    f"Found: {artist} | {venue} | "
-    f"{address} | {event_date} | {time}",
-    flush=True
-)
+        coordinates = geocode_address(address)
 
-if distance is None:
-    print(f"Distance not verified: {venue}", flush=True)
-    continue
+        if coordinates is None:
+            continue
 
-if distance > 15:
-    print(f"Outside search radius: {venue}", flush=True)
-    continue
+        distance = distance_miles(
+            center,
+            coordinates
+        )
 
-        key = (artist, venue, event_date.isoformat(), time)
+        print(f"{venue}: {distance:.2f} miles")
+
+        if distance > RADIUS:
+            continue
+
+        key = (
+            artist,
+            venue,
+            event_date.isoformat(),
+            time
+        )
 
         if key in seen:
             continue
@@ -158,13 +307,15 @@ if distance > 15:
             "artist": artist,
             "date": event_date.isoformat(),
             "time": time,
-            "description": "Live music performance.",
+            "description": f"Live music at {venue}.",
             "address": address,
-            "distance": distance,
+            "distance": round(distance, 2),
             "website": SOURCE
         })
 
-    events.sort(key=lambda event: event["date"])
+    events.sort(
+        key=lambda event: event["date"]
+    )
 
     return events
 
@@ -174,6 +325,7 @@ if __name__ == "__main__":
     events = collect_events()
 
     if not events:
+
         raise RuntimeError(
             "No verified events collected. "
             "Existing listings have been preserved."
@@ -187,10 +339,17 @@ if __name__ == "__main__":
     temporary = OUTPUT.with_suffix(".tmp")
 
     temporary.write_text(
-        json.dumps(data, indent=2, ensure_ascii=False),
+        json.dumps(
+            data,
+            indent=2,
+            ensure_ascii=False
+        ),
         encoding="utf-8"
     )
 
     temporary.replace(OUTPUT)
 
-    print(f"Collected {len(events)} music events.")
+    print(
+        f"SUCCESS: Collected {len(events)} "
+        "live music events."
+    )
