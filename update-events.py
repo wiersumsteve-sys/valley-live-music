@@ -343,7 +343,27 @@ if __name__ == "__main__":
     except Exception as error:
         print(f"Regional collection warning: {error}")
 
+
+    try:
+        import runpy
+
+        sidecar = runpy.run_path("sidecar-events.py")
+
+        sidecar_events = sidecar[
+            "collect_sidecar_events"
+        ]()
+
+        events.extend(sidecar_events)
+
+        print(
+            f"Added {len(sidecar_events)} Sidecar events."
+        )
+
+    except Exception as error:
+        print(f"Sidecar collection warning: {error}")
+
     unique = {}
+
 
     for event in events:
         key = (
