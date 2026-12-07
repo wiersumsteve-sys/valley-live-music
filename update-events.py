@@ -47,10 +47,16 @@ def get_zip_center():
     )
 
 
+
 def geocode_address(address):
+
+    # Pollyanna Brewing - St. Charles
+    if "106 s riverside" in address.lower():
+        return (41.912845, -88.311891)
 
     if address in location_cache:
         return location_cache[address]
+
 
     clean_address = re.sub(
         r",?\s*USA$",
