@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T13:36:56.917922-06:00",
+  "updated": "2026-12-07T13:55:32.718074-06:00",
   "events": [
     {
       "venue": "The Venue",
@@ -39,6 +39,16 @@
       "description": "Live music at 93 Octane Brewery.",
       "address": "1825 Lincoln Hwy, St. Charles, IL 60174, USA",
       "distance": 1.95,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "The House Pub",
+      "artist": "Open Mic",
+      "date": "2026-12-09",
+      "time": "8:00 PM",
+      "description": "Live music at The House Pub.",
+      "address": "16 S Riverside Ave, St. Charles, IL 60174, USA",
+      "distance": 0.49,
       "website": "https://www.stcalliance.org/livemusic"
     },
     {
@@ -162,6 +172,16 @@
       "website": "https://www.stcalliance.org/livemusic"
     },
     {
+      "venue": "The House Pub",
+      "artist": "Tim Swann",
+      "date": "2026-12-11",
+      "time": "9:00 PM",
+      "description": "Live music at The House Pub.",
+      "address": "16 S Riverside Ave, St. Charles, IL 60174, USA",
+      "distance": 0.49,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
       "venue": "Sidecar Supper Club & Beer Garden",
       "artist": "Pickled Ginger",
       "date": "2026-12-11",
@@ -170,6 +190,16 @@
       "address": "12 North River Street, Batavia, IL 60510",
       "distance": 4.78,
       "website": "https://www.sidecarsupperclub.com/events/2026/12/11/pickled-ginger"
+    },
+    {
+      "venue": "The House Pub",
+      "artist": "Mike Wheeler Band",
+      "date": "2026-12-11",
+      "time": "9:30 PM",
+      "description": "Live music at The House Pub.",
+      "address": "16 S Riverside Ave, St. Charles, IL 60174, USA",
+      "distance": 0.49,
+      "website": "https://www.stcalliance.org/livemusic"
     },
     {
       "venue": "Pollyanna Brewing & Distilling",
@@ -290,6 +320,16 @@
       "address": "12 North River Street, Batavia, IL 60510",
       "distance": 4.78,
       "website": "https://www.sidecarsupperclub.com/events/2026/12/12/ep-amp-the-surveyors"
+    },
+    {
+      "venue": "The House Pub",
+      "artist": "The Red Delicious",
+      "date": "2026-12-12",
+      "time": "9:30 PM",
+      "description": "Live music at The House Pub.",
+      "address": "16 S Riverside Ave, St. Charles, IL 60174, USA",
+      "distance": 0.49,
+      "website": "https://www.stcalliance.org/livemusic"
     },
     {
       "venue": "St. Charles Public Library",
