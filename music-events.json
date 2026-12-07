@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T11:25:19.589928-06:00",
+  "updated": "2026-12-07T12:09:02.316762-06:00",
   "events": [
     {
       "venue": "EvenFlow Music & Spirits",
@@ -10,6 +10,16 @@
       "address": "302 W State St, Geneva, IL 60134",
       "distance": 2.18,
       "website": "https://www.evenflowmusic.com/shows/387390"
+    },
+    {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "Hootenanny Acoustic Jam",
+      "date": "2026-12-08",
+      "time": "8:00 PM",
+      "description": "Acoustic community jam session.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2026/10/13/hootenanny-acoustic-jam-28bel"
     },
     {
       "venue": "93 Octane Brewery",
@@ -122,6 +132,16 @@
       "website": "https://www.stcalliance.org/livemusic"
     },
     {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "Pickled Ginger",
+      "date": "2026-12-11",
+      "time": "9:00 PM",
+      "description": "Blues and Americana.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2026/12/11/pickled-ginger"
+    },
+    {
       "venue": "93 Octane Brewery",
       "artist": "Live Music",
       "date": "2026-12-12",
@@ -212,6 +232,16 @@
       "website": "https://www.stcalliance.org/livemusic"
     },
     {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "E.P. & The Surveyors",
+      "date": "2026-12-12",
+      "time": "9:00 PM",
+      "description": "Rock and heartland soul.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2026/12/12/ep-amp-the-surveyors"
+    },
+    {
       "venue": "St. Charles Public Library",
       "artist": "Elgin Youth Symphony Orchestra: Hanson String Quartet",
       "date": "2026-12-13",
@@ -262,6 +292,16 @@
       "website": "https://www.stcalliance.org/livemusic"
     },
     {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "Bluegrass Sunday",
+      "date": "2026-12-13",
+      "time": "4:00 PM",
+      "description": "Live bluegrass music.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2025/11/2/bluegrass-sunday-danmh-t2lf3-8nhe4-d7wjh-j6yfc-gwzby-wajfn-dh42f"
+    },
+    {
       "venue": "EvenFlow Music & Spirits",
       "artist": "Open Jam | Every Tuesday",
       "date": "2026-12-15",
@@ -270,6 +310,16 @@
       "address": "302 W State St, Geneva, IL 60134",
       "distance": 2.18,
       "website": "https://www.evenflowmusic.com/shows/387391"
+    },
+    {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "The Old Fashioneds",
+      "date": "2026-12-18",
+      "time": "7:00 PM",
+      "description": "Live music in downtown Batavia.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2026/11/24/the-old-fashioneds"
     },
     {
       "venue": "EvenFlow Music & Spirits",
@@ -292,6 +342,26 @@
       "website": "https://www.evenflowmusic.com/shows/394202"
     },
     {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "John Till",
+      "date": "2026-12-19",
+      "time": "9:00 PM",
+      "description": "Live music in downtown Batavia.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2026/12/19/john-till"
+    },
+    {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "Bluegrass Sunday",
+      "date": "2026-12-20",
+      "time": "4:00 PM",
+      "description": "Live bluegrass music.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2025/11/2/bluegrass-sunday-danmh-t2lf3-8nhe4-d7wjh-j6yfc-gwzby-wajfn-xwfdg"
+    },
+    {
       "venue": "EvenFlow Music & Spirits",
       "artist": "Hunt House",
       "date": "2026-12-20",
@@ -302,6 +372,16 @@
       "website": "https://www.evenflowmusic.com/shows/397025"
     },
     {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "Sing in the Holidays with Quarter Turn Quartet",
+      "date": "2026-12-22",
+      "time": "6:30 PM",
+      "description": "Live music in downtown Batavia.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2026/12/23/sing-in-the-holidays-with-quarter-turn-quartet"
+    },
+    {
       "venue": "EvenFlow Music & Spirits",
       "artist": "Open Jam | Every Tuesday",
       "date": "2026-12-22",
@@ -310,6 +390,36 @@
       "address": "302 W State St, Geneva, IL 60134",
       "distance": 2.18,
       "website": "https://www.evenflowmusic.com/shows/387392"
+    },
+    {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "Hootenanny Acoustic Jam",
+      "date": "2026-12-22",
+      "time": "8:00 PM",
+      "description": "Acoustic community jam session.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2026/10/13/hootenanny-acoustic-jam-bjy3e"
+    },
+    {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "Chad Watson",
+      "date": "2026-12-26",
+      "time": "9:00 PM",
+      "description": "Live music in downtown Batavia.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2026/11/24/chad-watson"
+    },
+    {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "Bluegrass Sunday",
+      "date": "2026-12-27",
+      "time": "4:00 PM",
+      "description": "Live bluegrass music.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2025/11/2/bluegrass-sunday-danmh-t2lf3-8nhe4-d7wjh-j6yfc-gwzby-wajfn-xp65n"
     },
     {
       "venue": "EvenFlow Music & Spirits",
