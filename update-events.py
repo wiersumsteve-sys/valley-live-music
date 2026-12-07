@@ -362,7 +362,27 @@ if __name__ == "__main__":
     except Exception as error:
         print(f"Sidecar collection warning: {error}")
 
+
+    try:
+        import runpy
+
+        aurora = runpy.run_path("aurora-events.py")
+
+        aurora_events = aurora[
+            "collect_aurora_events"
+        ]()
+
+        events.extend(aurora_events)
+
+        print(
+            f"Added {len(aurora_events)} Aurora events."
+        )
+
+    except Exception as error:
+        print(f"Aurora collection warning: {error}")
+
     unique = {}
+
 
 
     for event in events:
