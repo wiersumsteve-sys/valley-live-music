@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-09T06:24:12.728139-06:00",
+  "updated": "2026-12-10T06:26:36.410534-06:00",
   "events": [
-    {
-      "venue": "93 Octane Brewery",
-      "artist": "Live Music",
-      "date": "2026-12-09",
-      "time": "6:00 PM - 9:00 PM",
-      "description": "Live music at 93 Octane Brewery.",
-      "address": "1825 Lincoln Hwy, St. Charles, IL 60174, USA",
-      "distance": 1.95,
-      "website": "https://www.stcalliance.org/livemusic"
-    },
-    {
-      "venue": "The House Pub",
-      "artist": "Open Mic",
-      "date": "2026-12-09",
-      "time": "8:00 PM",
-      "description": "Live music at The House Pub.",
-      "address": "16 S Riverside Ave, St. Charles, IL 60174, USA",
-      "distance": 0.49,
-      "website": "https://www.stcalliance.org/livemusic"
-    },
     {
       "venue": "EvenFlow Music & Spirits",
       "artist": "PBJ",
@@ -49,6 +29,16 @@
       "description": "Live music at McNally's Irish Pub & Kitchen.",
       "address": "109 W Main St, St. Charles, IL 60174, USA",
       "distance": 0.57,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "St. Charles Motorcycle Museum",
+      "artist": "Paul Franklin Holiday Concert",
+      "date": "2026-12-11",
+      "time": "7:00 PM - 10:00 PM",
+      "description": "Live music at St. Charles Motorcycle Museum.",
+      "address": "1317 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.37,
       "website": "https://www.stcalliance.org/livemusic"
     },
     {
@@ -172,6 +162,16 @@
       "website": "https://www.stcalliance.org/livemusic"
     },
     {
+      "venue": "RocHaus",
+      "artist": "Suburban Sound Syndicate",
+      "date": "2026-12-11",
+      "time": "Check venue for showtime",
+      "description": "Electronic music featuring multiple artists.",
+      "address": "96 W Main Street, West Dundee, IL 60118",
+      "distance": 12.44,
+      "website": "https://suburbansoundsyndicate.com/sss-018#heading-FbgEI0Xqr6"
+    },
+    {
       "venue": "Pollyanna Brewing & Distilling",
       "artist": "Matt Keen",
       "date": "2026-12-12",
@@ -189,6 +189,16 @@
       "description": "Live music at 93 Octane Brewery.",
       "address": "1825 Lincoln Hwy, St. Charles, IL 60174, USA",
       "distance": 1.95,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "St. Charles Motorcycle Museum",
+      "artist": "Jacquelyn Vale",
+      "date": "2026-12-12",
+      "time": "6:00 PM - 9:00 PM",
+      "description": "Live music at St. Charles Motorcycle Museum.",
+      "address": "1317 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.37,
       "website": "https://www.stcalliance.org/livemusic"
     },
     {
@@ -300,6 +310,16 @@
       "address": "16 S Riverside Ave, St. Charles, IL 60174, USA",
       "distance": 0.49,
       "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "RocHaus",
+      "artist": "Mr. Blotto & Joe Marcinek’s Dead Funk Summit",
+      "date": "2026-12-12",
+      "time": "Check venue for showtime",
+      "description": "Live jam and funk music.",
+      "address": "96 W Main Street, West Dundee, IL 60118",
+      "distance": 12.44,
+      "website": "https://wl.eventim.us/event/mr-blotto-and-joe-marcineks-dead-funk-summit/712649?afflky=RochausEntertainment"
     },
     {
       "venue": "St. Charles Public Library",
@@ -670,6 +690,16 @@
       "address": "21 S Broadway Ave, Aurora, IL 60505",
       "distance": 11.25,
       "website": "https://www.eventbrite.com/e/demetria-taylor-tickets-2003404627170?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "Omar Coleman",
+      "date": "2027-01-09",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Aurora.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/omar-coleman-tickets-2005030468104?aff=odwdwdspacecraft"
     }
   ]
 }
