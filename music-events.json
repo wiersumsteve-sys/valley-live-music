@@ -1,156 +1,6 @@
 {
-  "updated": "2026-12-11T06:14:32.964072-06:00",
+  "updated": "2026-12-12T05:56:36.252971-06:00",
   "events": [
-    {
-      "venue": "McNally's Irish Pub & Kitchen",
-      "artist": "Damien Aherne",
-      "date": "2026-12-11",
-      "time": "6:00 PM",
-      "description": "Live music at McNally's Irish Pub & Kitchen.",
-      "address": "109 W Main St, St. Charles, IL 60174, USA",
-      "distance": 0.57,
-      "website": "https://www.stcalliance.org/livemusic"
-    },
-    {
-      "venue": "St. Charles Motorcycle Museum",
-      "artist": "Paul Franklin Holiday Concert",
-      "date": "2026-12-11",
-      "time": "7:00 PM - 10:00 PM",
-      "description": "Live music at St. Charles Motorcycle Museum.",
-      "address": "1317 E Main St, St. Charles, IL 60174, USA",
-      "distance": 0.37,
-      "website": "https://www.stcalliance.org/livemusic"
-    },
-    {
-      "venue": "Brother Chimp Brewing",
-      "artist": "Matt Keen",
-      "date": "2026-12-11",
-      "time": "7:00 PM - 9:00 PM",
-      "description": "Live music at Brother Chimp Brewing.",
-      "address": "303 N 4th St Ste A, St. Charles, IL 60174, USA",
-      "distance": 0.65,
-      "website": "https://www.stcalliance.org/livemusic"
-    },
-    {
-      "venue": "La Za'Za' Trattoria",
-      "artist": "Live Music",
-      "date": "2026-12-11",
-      "time": "7:30 PM - 10:30 PM",
-      "description": "Live music at La Za'Za' Trattoria.",
-      "address": "5 S 1st St, St. Charles, IL 60174, USA",
-      "distance": 0.56,
-      "website": "https://www.stcalliance.org/livemusic"
-    },
-    {
-      "venue": "Rox City Grill",
-      "artist": "Peter Miletic",
-      "date": "2026-12-11",
-      "time": "8:00 PM - 11:00 PM",
-      "description": "Live music at Rox City Grill.",
-      "address": "100 W Main St, St. Charles, IL 60174, USA",
-      "distance": 0.58,
-      "website": "https://www.stcalliance.org/livemusic"
-    },
-    {
-      "venue": "Arcada Theatre",
-      "artist": "The Oak Ridge Boys Christmas Show",
-      "date": "2026-12-11",
-      "time": "8:00 PM",
-      "description": "Live music at Arcada Theatre.",
-      "address": "105 E Main St, St. Charles, IL 60174, USA",
-      "distance": 0.48,
-      "website": "https://www.stcalliance.org/livemusic"
-    },
-    {
-      "venue": "Rock 'N Ravioli",
-      "artist": "Live Blues with Luke Repass",
-      "date": "2026-12-11",
-      "time": "8:00 PM",
-      "description": "Live music at Rock 'N Ravioli.",
-      "address": "105 E Main St, St. Charles, IL 60174, USA",
-      "distance": 0.48,
-      "website": "https://www.stcalliance.org/livemusic"
-    },
-    {
-      "venue": "Rox City Grill",
-      "artist": "Johnny Burnett",
-      "date": "2026-12-11",
-      "time": "8:00 PM - 11:00 PM",
-      "description": "Live music at Rox City Grill.",
-      "address": "100 W Main St, St. Charles, IL 60174, USA",
-      "distance": 0.58,
-      "website": "https://www.stcalliance.org/livemusic"
-    },
-    {
-      "venue": "EvenFlow Music & Spirits",
-      "artist": "Hairbanger's Ball",
-      "date": "2026-12-11",
-      "time": "8:00 PM",
-      "description": "'80s Hair Rock Tribute",
-      "address": "302 W State St, Geneva, IL 60134",
-      "distance": 2.18,
-      "website": "https://www.evenflowmusic.com/shows/391249"
-    },
-    {
-      "venue": "The Venue",
-      "artist": "Gary Hoey's \"HO HO HOEY Rockin’ Holiday Tour\"",
-      "date": "2026-12-11",
-      "time": "8:00 PM",
-      "description": "Live music in downtown Aurora.",
-      "address": "21 S Broadway Ave, Aurora, IL 60505",
-      "distance": 11.25,
-      "website": "https://www.eventbrite.com/e/gary-hoeys-ho-ho-hoey-rockin-holiday-tour-tickets-1990176753243?aff=odwdwdspacecraft"
-    },
-    {
-      "venue": "Club Arcada",
-      "artist": "Rosie & The Rivets",
-      "date": "2026-12-11",
-      "time": "8:30 PM",
-      "description": "Live music at Club Arcada.",
-      "address": "105 E Main St, St. Charles, IL 60174, USA",
-      "distance": 0.48,
-      "website": "https://www.stcalliance.org/livemusic"
-    },
-    {
-      "venue": "The House Pub",
-      "artist": "Tim Swann",
-      "date": "2026-12-11",
-      "time": "9:00 PM",
-      "description": "Live music at The House Pub.",
-      "address": "16 S Riverside Ave, St. Charles, IL 60174, USA",
-      "distance": 0.49,
-      "website": "https://www.stcalliance.org/livemusic"
-    },
-    {
-      "venue": "Sidecar Supper Club & Beer Garden",
-      "artist": "Pickled Ginger",
-      "date": "2026-12-11",
-      "time": "9:00 PM",
-      "description": "Blues and Americana.",
-      "address": "12 North River Street, Batavia, IL 60510",
-      "distance": 4.78,
-      "website": "https://www.sidecarsupperclub.com/events/2026/12/11/pickled-ginger"
-    },
-    {
-      "venue": "The House Pub",
-      "artist": "Mike Wheeler Band",
-      "date": "2026-12-11",
-      "time": "9:30 PM",
-      "description": "Live music at The House Pub.",
-      "address": "16 S Riverside Ave, St. Charles, IL 60174, USA",
-      "distance": 0.49,
-      "website": "https://www.stcalliance.org/livemusic"
-    },
-    {
-      "venue": "RocHaus",
-      "artist": "Suburban Sound Syndicate",
-      "date": "2026-12-11",
-      "time": "Check venue for showtime",
-      "description": "Electronic music featuring multiple artists.",
-      "address": "96 W Main Street, West Dundee, IL 60118",
-      "distance": 12.44,
-      "website": "https://suburbansoundsyndicate.com/sss-018#heading-FbgEI0Xqr6"
-    },
     {
       "venue": "Pollyanna Brewing & Distilling",
       "artist": "Matt Keen",
@@ -189,6 +39,16 @@
       "description": "Live music at The Wine Exchange.",
       "address": "1 Illinois St #140, St. Charles, IL 60174, USA",
       "distance": 0.6,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Fox Social",
+      "artist": "Shawn Kumar Music",
+      "date": "2026-12-12",
+      "time": "7:00 PM",
+      "description": "Live music at Fox Social.",
+      "address": "104 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.47,
       "website": "https://www.stcalliance.org/livemusic"
     },
     {
@@ -290,16 +150,6 @@
       "address": "16 S Riverside Ave, St. Charles, IL 60174, USA",
       "distance": 0.49,
       "website": "https://www.stcalliance.org/livemusic"
-    },
-    {
-      "venue": "RocHaus",
-      "artist": "Mr. Blotto & Joe Marcinek’s Dead Funk Summit",
-      "date": "2026-12-12",
-      "time": "Check venue for showtime",
-      "description": "Live jam and funk music.",
-      "address": "96 W Main Street, West Dundee, IL 60118",
-      "distance": 12.44,
-      "website": "https://wl.eventim.us/event/mr-blotto-and-joe-marcineks-dead-funk-summit/712649?afflky=RochausEntertainment"
     },
     {
       "venue": "St. Charles Public Library",
