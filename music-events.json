@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T06:28:32.150863-06:00",
+  "updated": "2026-12-15T06:17:23.407004-06:00",
   "events": [
     {
       "venue": "The Venue",
@@ -330,6 +330,16 @@
       "address": "302 W State St, Geneva, IL 60134",
       "distance": 2.18,
       "website": "https://www.evenflowmusic.com/shows/396571"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "PBJ",
+      "date": "2027-01-14",
+      "time": "8:00 PM",
+      "description": "Classic Vinyl Hits | Every 2nd & 4th Thursday",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/396578"
     }
   ]
 }
