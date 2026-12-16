@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-16T05:42:35.272727-06:00",
+  "updated": "2026-12-16T07:49:54.793997-06:00",
   "events": [
+    {
+      "venue": "93 Octane Brewery",
+      "artist": "Live Music",
+      "date": "2026-12-16",
+      "time": "6:00 PM - 9:00 PM",
+      "description": "Live music at 93 Octane Brewery.",
+      "address": "1825 Lincoln Hwy, St. Charles, IL 60174, USA",
+      "distance": 1.95,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Arcada Theatre",
+      "artist": "A Tremonti Christmas",
+      "date": "2026-12-16",
+      "time": "7:30 PM",
+      "description": "Live music at Arcada Theatre.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
     {
       "venue": "The House Pub",
       "artist": "Open Mic",
@@ -9,6 +29,146 @@
       "description": "Live music at The House Pub.",
       "address": "16 S Riverside Ave, St. Charles, IL 60174, USA",
       "distance": 0.49,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "Roots & Thirds w Shawn Maxwell wsg Oswego High School Jazz Combo and more!",
+      "date": "2026-12-17",
+      "time": "7:00 PM",
+      "description": "Live jazz performance.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/roots-thirds-w-shawn-maxwell-wsg-oswego-high-school-jazz-combo-and-more-tickets-2002651277882?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "St. Charles Motorcycle Museum",
+      "artist": "Holiday Open Mic Night with Jimi D’Luc",
+      "date": "2026-12-18",
+      "time": "6:00 PM - 10:00 PM",
+      "description": "Live music at St. Charles Motorcycle Museum.",
+      "address": "1317 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.37,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "McNally's Irish Pub & Kitchen",
+      "artist": "Live Music",
+      "date": "2026-12-18",
+      "time": "6:00 PM",
+      "description": "Live music at McNally's Irish Pub & Kitchen.",
+      "address": "109 W Main St, St. Charles, IL 60174, USA",
+      "distance": 0.57,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Brother Chimp Brewing",
+      "artist": "Jason Benefield",
+      "date": "2026-12-18",
+      "time": "6:00 PM - 9:00 PM",
+      "description": "Live music at Brother Chimp Brewing.",
+      "address": "303 N 4th St Ste A, St. Charles, IL 60174, USA",
+      "distance": 0.65,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "The Old Fashioneds",
+      "date": "2026-12-18",
+      "time": "7:00 PM",
+      "description": "Live music in downtown Batavia.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2026/11/24/the-old-fashioneds"
+    },
+    {
+      "venue": "Arcada Theatre",
+      "artist": "Ricky Skaggs & Kentucky Thunder Christmas",
+      "date": "2026-12-18",
+      "time": "7:30 PM",
+      "description": "Live music at Arcada Theatre.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "La Za'Za' Trattoria",
+      "artist": "Regina Karma & Rodney Gipson",
+      "date": "2026-12-18",
+      "time": "7:30 PM - 10:30 PM",
+      "description": "Live music at La Za'Za' Trattoria.",
+      "address": "5 S 1st St, St. Charles, IL 60174, USA",
+      "distance": 0.56,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Rox City Grill",
+      "artist": "Peter Miletic",
+      "date": "2026-12-18",
+      "time": "8:00 PM - 11:00 PM",
+      "description": "Live music at Rox City Grill.",
+      "address": "100 W Main St, St. Charles, IL 60174, USA",
+      "distance": 0.58,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Arcada Theatre",
+      "artist": "Los Lobs",
+      "date": "2026-12-18",
+      "time": "8:00 PM",
+      "description": "Live music at Arcada Theatre.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Rox City Grill",
+      "artist": "Chris Powell",
+      "date": "2026-12-18",
+      "time": "8:00 PM - 11:00 PM",
+      "description": "Live music at Rox City Grill.",
+      "address": "100 W Main St, St. Charles, IL 60174, USA",
+      "distance": 0.58,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Mike and Joe",
+      "date": "2026-12-18",
+      "time": "8:00 PM",
+      "description": "Popular Rock",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/391260"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "Second Hand News",
+      "date": "2026-12-18",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Aurora.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/second-hand-news-tickets-2003404155760?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "Club Arcada",
+      "artist": "Vintage Swing Band",
+      "date": "2026-12-18",
+      "time": "8:30 PM",
+      "description": "Live music at Club Arcada.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Rock 'N Ravioli",
+      "artist": "Live Blues with Downtown Charlie Brown Band",
+      "date": "2026-12-18",
+      "time": "8:30 PM",
+      "description": "Live music at Rock 'N Ravioli.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
       "website": "https://www.stcalliance.org/livemusic"
     },
     {
@@ -32,6 +192,26 @@
       "website": "https://www.stcalliance.org/livemusic"
     },
     {
+      "venue": "93 Octane Brewery",
+      "artist": "Live Music",
+      "date": "2026-12-19",
+      "time": "1:00 PM - 4:00 PM",
+      "description": "Live music at 93 Octane Brewery.",
+      "address": "1825 Lincoln Hwy, St. Charles, IL 60174, USA",
+      "distance": 1.95,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Brother Chimp Brewing",
+      "artist": "Noah Gabriel",
+      "date": "2026-12-19",
+      "time": "4:30 PM - 6:30 PM",
+      "description": "Live music at Brother Chimp Brewing.",
+      "address": "303 N 4th St Ste A, St. Charles, IL 60174, USA",
+      "distance": 0.65,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
       "venue": "Pollyanna Brewing & Distilling",
       "artist": "New Vintage String with Ryan Carney",
       "date": "2026-12-19",
@@ -40,6 +220,76 @@
       "address": "106 S Riverside Ave, St. Charles, IL 60174, USA",
       "distance": 0.52,
       "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "The Wine Exchange",
+      "artist": "Jacquelyn Vale",
+      "date": "2026-12-19",
+      "time": "6:00 PM - 9:00 PM",
+      "description": "Live music at The Wine Exchange.",
+      "address": "1 Illinois St #140, St. Charles, IL 60174, USA",
+      "distance": 0.6,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Arcada Theatre",
+      "artist": "Merry Beary Mockstar",
+      "date": "2026-12-19",
+      "time": "8:00 PM",
+      "description": "Live music at Arcada Theatre.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Rox City Grill",
+      "artist": "Chris Powell",
+      "date": "2026-12-19",
+      "time": "8:00 PM - 11:00 PM",
+      "description": "Live music at Rox City Grill.",
+      "address": "100 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.47,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Tennessee Whiskey",
+      "date": "2026-12-19",
+      "time": "8:00 PM",
+      "description": "Chris Stapleton Tribute",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/394202"
+    },
+    {
+      "venue": "Club Arcada",
+      "artist": "Jimmy Nick & Band",
+      "date": "2026-12-19",
+      "time": "8:30 PM",
+      "description": "Live music at Club Arcada.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Rock 'N Ravioli",
+      "artist": "88 Keys - Dueling Pianos",
+      "date": "2026-12-19",
+      "time": "8:30 PM",
+      "description": "Live music at Rock 'N Ravioli.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "John Till",
+      "date": "2026-12-19",
+      "time": "9:00 PM",
+      "description": "Live music in downtown Batavia.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2026/12/19/john-till"
     },
     {
       "venue": "The House Pub",
@@ -52,6 +302,46 @@
       "website": "https://www.stcalliance.org/livemusic"
     },
     {
+      "venue": "The Venue",
+      "artist": "Pete Ellman Big Band's \"The 12 Grooves of Christmas\" WSG Angel Spiccia",
+      "date": "2026-12-20",
+      "time": "3:00 PM",
+      "description": "Live big band jazz.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/pete-ellman-big-bands-the-12-grooves-of-christmas-wsg-angel-spiccia-tickets-2003709899247?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "Brother Chimp Brewing",
+      "artist": "Cheryl Rodey",
+      "date": "2026-12-20",
+      "time": "4:00 PM - 6:00 PM",
+      "description": "Live music at Brother Chimp Brewing.",
+      "address": "303 N 4th St Ste A, St. Charles, IL 60174, USA",
+      "distance": 0.65,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Club Arcada",
+      "artist": "Songs of Sinatra with Vince Amore",
+      "date": "2026-12-20",
+      "time": "4:00 PM - 7:30 PM",
+      "description": "Live music at Club Arcada.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "Bluegrass Sunday",
+      "date": "2026-12-20",
+      "time": "4:00 PM",
+      "description": "Live bluegrass music.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2025/11/2/bluegrass-sunday-danmh-t2lf3-8nhe4-d7wjh-j6yfc-gwzby-wajfn-xwfdg"
+    },
+    {
       "venue": "Pollyanna Brewing & Distilling",
       "artist": "New Vintage String with Ryan Carney",
       "date": "2026-12-20",
@@ -60,6 +350,276 @@
       "address": "106 S Riverside Ave, St. Charles, IL 60174, USA",
       "distance": 0.52,
       "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Hunt House",
+      "date": "2026-12-20",
+      "time": "5:00 PM",
+      "description": "Transient, Leslie Hunt Band, Cut the Wires",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/397025"
+    },
+    {
+      "venue": "Arcada Theatre",
+      "artist": "Blue Öyster Cult with Special Guest Cheap Foreign Cars",
+      "date": "2026-12-20",
+      "time": "7:00 PM",
+      "description": "Live music at Arcada Theatre.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "2ND SHOW ADDED! Pete Ellman Big Band's \"The 12 Grooves of Christmas\"",
+      "date": "2026-12-20",
+      "time": "7:00 PM",
+      "description": "Live big band jazz.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/2nd-show-added-pete-ellman-big-bands-the-12-grooves-of-christmas-tickets-2005780717119?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "Bill Scott Sheets - Celebration of Life Concert",
+      "date": "2026-12-21",
+      "time": "7:30 PM",
+      "description": "Live music in downtown Aurora.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/bill-scott-sheets-celebration-of-life-concert-tickets-2005477415937?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "Sing in the Holidays with Quarter Turn Quartet",
+      "date": "2026-12-22",
+      "time": "6:30 PM",
+      "description": "Live music in downtown Batavia.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2026/12/23/sing-in-the-holidays-with-quarter-turn-quartet"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "PETE ELLMAN BIG BAND with Glen Ellyn Big Band",
+      "date": "2026-12-22",
+      "time": "6:30 PM",
+      "description": "Live big band jazz.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/pete-ellman-big-band-with-glen-ellyn-big-band-tickets-2004484047746?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Open Jam | Every Tuesday",
+      "date": "2026-12-22",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Geneva.",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/387392"
+    },
+    {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "Hootenanny Acoustic Jam",
+      "date": "2026-12-22",
+      "time": "8:00 PM",
+      "description": "Acoustic community jam session.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2026/10/13/hootenanny-acoustic-jam-bjy3e"
+    },
+    {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "Chad Watson",
+      "date": "2026-12-26",
+      "time": "9:00 PM",
+      "description": "Live music in downtown Batavia.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2026/11/24/chad-watson"
+    },
+    {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "Bluegrass Sunday",
+      "date": "2026-12-27",
+      "time": "4:00 PM",
+      "description": "Live bluegrass music.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2025/11/2/bluegrass-sunday-danmh-t2lf3-8nhe4-d7wjh-j6yfc-gwzby-wajfn-xp65n"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "Pat Bergeson & Annie Sellick",
+      "date": "2026-12-27",
+      "time": "7:00 PM",
+      "description": "Live music in downtown Aurora.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/pat-bergeson-annie-sellick-tickets-2003404399489?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Open Jam | Every Tuesday",
+      "date": "2026-12-29",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Geneva.",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/387393"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "The Boy Band Night + '90s Pop Nation",
+      "date": "2026-12-31",
+      "time": "9:00 PM",
+      "description": "NEW YEARS EVE PARTY!",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/394351"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "NYE with Toronzo Cannon - The 3Peat!",
+      "date": "2026-12-31",
+      "time": "9:30 PM",
+      "description": "Live music in downtown Aurora.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/nye-with-toronzo-cannon-the-3peat-tickets-2004012581578?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Gallery",
+      "date": "2027-01-02",
+      "time": "8:00 PM",
+      "description": "Classic Rock Deep Cuts",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/397014"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "ROCKS OFF - Rolling Stones Tribute",
+      "date": "2027-01-02",
+      "time": "8:00 PM",
+      "description": "Live tribute concert.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/rocks-off-rolling-stones-tribute-tickets-2005466174313?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "PETE ELLMAN BIG BAND with Brass Tracks Jazz Orchestra",
+      "date": "2027-01-05",
+      "time": "6:30 PM",
+      "description": "Live big band jazz.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/pete-ellman-big-band-with-brass-tracks-jazz-orchestra-tickets-2004484350652?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Open Jam | Every Tuesday",
+      "date": "2027-01-05",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Geneva.",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/396570"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "Roots & Thirds w Shawn Maxwell feat. Youth Jazz Ensemble of DuPage",
+      "date": "2027-01-07",
+      "time": "7:00 PM",
+      "description": "Live jazz performance.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/roots-thirds-w-shawn-maxwell-feat-youth-jazz-ensemble-of-dupage-tickets-2002727294249?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Dueling Pianos",
+      "date": "2027-01-08",
+      "time": "8:00 PM",
+      "description": "Music, Comedy and Requests",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/394343"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "Demetria Taylor",
+      "date": "2027-01-08",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Aurora.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/demetria-taylor-tickets-2003404627170?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "Omar Coleman",
+      "date": "2027-01-09",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Aurora.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/omar-coleman-tickets-2005030468104?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "PETE ELLMAN BIG BAND with Batavia & Barrington High School",
+      "date": "2027-01-12",
+      "time": "6:30 PM",
+      "description": "Live big band jazz.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/pete-ellman-big-band-with-batavia-barrington-high-school-tickets-2002719110772?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Open Jam | Every Tuesday",
+      "date": "2027-01-12",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Geneva.",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/396571"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "PBJ",
+      "date": "2027-01-14",
+      "time": "8:00 PM",
+      "description": "Classic Vinyl Hits | Every 2nd & 4th Thursday",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/396578"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "Killing Me Smalls + ChiTown Popes",
+      "date": "2027-01-15",
+      "time": "7:00 PM",
+      "description": "'90s, '00s Alt Rock + High-Energy Rock, Pop",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/396568"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "The Imperial Sound",
+      "date": "2027-01-15",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Aurora.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/the-imperial-sound-tickets-2005467350832?aff=odwdwdspacecraft"
     }
   ]
 }
