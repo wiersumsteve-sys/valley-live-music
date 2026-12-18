@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-17T05:25:48.360140-06:00",
+  "updated": "2026-12-18T05:27:08.688717-06:00",
   "events": [
-    {
-      "venue": "The Venue",
-      "artist": "Roots & Thirds w Shawn Maxwell wsg Oswego High School Jazz Combo and more!",
-      "date": "2026-12-17",
-      "time": "7:00 PM",
-      "description": "Live jazz performance.",
-      "address": "21 S Broadway Ave, Aurora, IL 60505",
-      "distance": 11.25,
-      "website": "https://www.eventbrite.com/e/roots-thirds-w-shawn-maxwell-wsg-oswego-high-school-jazz-combo-and-more-tickets-2002651277882?aff=odwdwdspacecraft"
-    },
     {
       "venue": "St. Charles Motorcycle Museum",
       "artist": "Holiday Open Mic Night with Jimi D’Luc",
@@ -23,7 +13,7 @@
     },
     {
       "venue": "McNally's Irish Pub & Kitchen",
-      "artist": "Live Music",
+      "artist": "Halfway to Main",
       "date": "2026-12-18",
       "time": "6:00 PM",
       "description": "Live music at McNally's Irish Pub & Kitchen.",
@@ -73,7 +63,7 @@
     },
     {
       "venue": "Arcada Theatre",
-      "artist": "Los Lobs",
+      "artist": "Los Lobos",
       "date": "2026-12-18",
       "time": "8:00 PM",
       "description": "Live music at Arcada Theatre.",
@@ -169,6 +159,16 @@
       "description": "Live music at 93 Octane Brewery.",
       "address": "1825 Lincoln Hwy, St. Charles, IL 60174, USA",
       "distance": 1.95,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "St. Charles Motorcycle Museum",
+      "artist": "Jacksson Hamilton",
+      "date": "2026-12-19",
+      "time": "4:00 PM - 7:00 PM",
+      "description": "Live music at St. Charles Motorcycle Museum.",
+      "address": "1317 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.37,
       "website": "https://www.stcalliance.org/livemusic"
     },
     {
@@ -292,6 +292,16 @@
       "website": "https://www.stcalliance.org/livemusic"
     },
     {
+      "venue": "McNally's Irish Pub & Kitchen",
+      "artist": "Ian Gould",
+      "date": "2026-12-20",
+      "time": "4:00 PM - 7:00 PM",
+      "description": "Live music at McNally's Irish Pub & Kitchen.",
+      "address": "109 W Main St, St. Charles, IL 60174, USA",
+      "distance": 0.57,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
       "venue": "Club Arcada",
       "artist": "Songs of Sinatra with Vince Amore",
       "date": "2026-12-20",
@@ -352,16 +362,6 @@
       "website": "https://www.eventbrite.com/e/2nd-show-added-pete-ellman-big-bands-the-12-grooves-of-christmas-tickets-2005780717119?aff=odwdwdspacecraft"
     },
     {
-      "venue": "RocHaus",
-      "artist": "Esculis",
-      "date": "2026-12-20",
-      "time": "Check venue for showtime",
-      "description": "Live music in downtown West Dundee.",
-      "address": "96 W Main Street, West Dundee, IL 60118",
-      "distance": 12.44,
-      "website": "https://rochaus.com/shows-tickets/"
-    },
-    {
       "venue": "The Venue",
       "artist": "Bill Scott Sheets - Celebration of Life Concert",
       "date": "2026-12-21",
@@ -420,16 +420,6 @@
       "address": "12 North River Street, Batavia, IL 60510",
       "distance": 4.78,
       "website": "https://www.sidecarsupperclub.com/events/2026/11/24/chad-watson"
-    },
-    {
-      "venue": "RocHaus",
-      "artist": "Cesare Salad and the Spicy Croutons",
-      "date": "2026-12-26",
-      "time": "Check venue for showtime",
-      "description": "Live music in downtown West Dundee.",
-      "address": "96 W Main Street, West Dundee, IL 60118",
-      "distance": 12.44,
-      "website": "https://rochaus.com/shows-tickets/"
     },
     {
       "venue": "Sidecar Supper Club & Beer Garden",
@@ -552,16 +542,6 @@
       "website": "https://www.eventbrite.com/e/demetria-taylor-tickets-2003404627170?aff=odwdwdspacecraft"
     },
     {
-      "venue": "RocHaus",
-      "artist": "Dilator",
-      "date": "2027-01-08",
-      "time": "Check venue for showtime",
-      "description": "Live music in downtown West Dundee.",
-      "address": "96 W Main Street, West Dundee, IL 60118",
-      "distance": 12.44,
-      "website": "https://rochaus.com/shows-tickets/"
-    },
-    {
       "venue": "The Venue",
       "artist": "Omar Coleman",
       "date": "2027-01-09",
@@ -570,16 +550,6 @@
       "address": "21 S Broadway Ave, Aurora, IL 60505",
       "distance": 11.25,
       "website": "https://www.eventbrite.com/e/omar-coleman-tickets-2005030468104?aff=odwdwdspacecraft"
-    },
-    {
-      "venue": "RocHaus",
-      "artist": "SONIDOS — Latin Night",
-      "date": "2027-01-09",
-      "time": "Check venue for showtime",
-      "description": "Live music in downtown West Dundee.",
-      "address": "96 W Main Street, West Dundee, IL 60118",
-      "distance": 12.44,
-      "website": "https://rochaus.com/shows-tickets/"
     },
     {
       "venue": "The Venue",
