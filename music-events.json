@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-23T05:30:33.229228-06:00",
+  "updated": "2026-12-24T05:35:02.978179-06:00",
   "events": [
-    {
-      "venue": "Club Arcada",
-      "artist": "Rat Pack Christmas Dinner & Show",
-      "date": "2026-12-23",
-      "time": "7:30 PM",
-      "description": "Live music at Club Arcada.",
-      "address": "105 E Main St, St. Charles, IL 60174, USA",
-      "distance": 0.48,
-      "website": "https://www.stcalliance.org/livemusic"
-    },
-    {
-      "venue": "The House Pub",
-      "artist": "Open Mic",
-      "date": "2026-12-23",
-      "time": "8:00 PM",
-      "description": "Live music at The House Pub.",
-      "address": "16 S Riverside Ave, St. Charles, IL 60174, USA",
-      "distance": 0.49,
-      "website": "https://www.stcalliance.org/livemusic"
-    },
     {
       "venue": "McNally's Irish Pub & Kitchen",
       "artist": "Halfway to Main",
@@ -170,6 +150,16 @@
       "address": "16 S Riverside Ave, St. Charles, IL 60174, USA",
       "distance": 0.49,
       "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "RocHaus",
+      "artist": "Cesare Salad and the Spicy Croutons",
+      "date": "2026-12-26",
+      "time": "Check venue for showtime",
+      "description": "Live music in downtown West Dundee.",
+      "address": "96 W Main Street, West Dundee, IL 60118",
+      "distance": 12.44,
+      "website": "https://rochaus.com/shows-tickets/"
     },
     {
       "venue": "Club Arcada",
@@ -332,6 +322,16 @@
       "website": "https://www.sidecarsupperclub.com/events/2027/1/8/kevin-presbrey"
     },
     {
+      "venue": "RocHaus",
+      "artist": "Dilator",
+      "date": "2027-01-08",
+      "time": "Check venue for showtime",
+      "description": "Live music in downtown West Dundee.",
+      "address": "96 W Main Street, West Dundee, IL 60118",
+      "distance": 12.44,
+      "website": "https://rochaus.com/shows-tickets/"
+    },
+    {
       "venue": "The Venue",
       "artist": "Omar Coleman",
       "date": "2027-01-09",
@@ -350,6 +350,16 @@
       "address": "12 North River Street, Batavia, IL 60510",
       "distance": 4.78,
       "website": "https://www.sidecarsupperclub.com/events/2027/1/9/austen-stone"
+    },
+    {
+      "venue": "RocHaus",
+      "artist": "SONIDOS — Latin Night",
+      "date": "2027-01-09",
+      "time": "Check venue for showtime",
+      "description": "Live music in downtown West Dundee.",
+      "address": "96 W Main Street, West Dundee, IL 60118",
+      "distance": 12.44,
+      "website": "https://rochaus.com/shows-tickets/"
     },
     {
       "venue": "Sidecar Supper Club & Beer Garden",
@@ -530,6 +540,46 @@
       "address": "12 North River Street, Batavia, IL 60510",
       "distance": 4.78,
       "website": "https://www.sidecarsupperclub.com/events/2027/1/22/rob-lytle"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "The Petty Nicks Fix",
+      "date": "2027-01-23",
+      "time": "8:00 PM",
+      "description": "The best of Tom Petty & Stevie Nicks",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/398928"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "A Letter To Leonard Cohen: Presented by Adela",
+      "date": "2027-01-23",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Aurora.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/a-letter-to-leonard-cohen-presented-by-adela-tickets-2006246887447?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "Aaron Kelly",
+      "date": "2027-01-23",
+      "time": "9:00 PM",
+      "description": "Live music in downtown Batavia.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2027/1/23/aaron-kelly"
+    },
+    {
+      "venue": "RocHaus",
+      "artist": "Starkill",
+      "date": "2027-01-23",
+      "time": "Check venue for showtime",
+      "description": "Live music in downtown West Dundee.",
+      "address": "96 W Main Street, West Dundee, IL 60118",
+      "distance": 12.44,
+      "website": "https://rochaus.com/shows-tickets/"
     }
   ]
 }
