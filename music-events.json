@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:35:02.978179-06:00",
+  "updated": "2026-12-25T05:29:20.113387-06:00",
   "events": [
     {
       "venue": "McNally's Irish Pub & Kitchen",
@@ -150,16 +150,6 @@
       "address": "16 S Riverside Ave, St. Charles, IL 60174, USA",
       "distance": 0.49,
       "website": "https://www.stcalliance.org/livemusic"
-    },
-    {
-      "venue": "RocHaus",
-      "artist": "Cesare Salad and the Spicy Croutons",
-      "date": "2026-12-26",
-      "time": "Check venue for showtime",
-      "description": "Live music in downtown West Dundee.",
-      "address": "96 W Main Street, West Dundee, IL 60118",
-      "distance": 12.44,
-      "website": "https://rochaus.com/shows-tickets/"
     },
     {
       "venue": "Club Arcada",
@@ -322,16 +312,6 @@
       "website": "https://www.sidecarsupperclub.com/events/2027/1/8/kevin-presbrey"
     },
     {
-      "venue": "RocHaus",
-      "artist": "Dilator",
-      "date": "2027-01-08",
-      "time": "Check venue for showtime",
-      "description": "Live music in downtown West Dundee.",
-      "address": "96 W Main Street, West Dundee, IL 60118",
-      "distance": 12.44,
-      "website": "https://rochaus.com/shows-tickets/"
-    },
-    {
       "venue": "The Venue",
       "artist": "Omar Coleman",
       "date": "2027-01-09",
@@ -350,16 +330,6 @@
       "address": "12 North River Street, Batavia, IL 60510",
       "distance": 4.78,
       "website": "https://www.sidecarsupperclub.com/events/2027/1/9/austen-stone"
-    },
-    {
-      "venue": "RocHaus",
-      "artist": "SONIDOS — Latin Night",
-      "date": "2027-01-09",
-      "time": "Check venue for showtime",
-      "description": "Live music in downtown West Dundee.",
-      "address": "96 W Main Street, West Dundee, IL 60118",
-      "distance": 12.44,
-      "website": "https://rochaus.com/shows-tickets/"
     },
     {
       "venue": "Sidecar Supper Club & Beer Garden",
@@ -572,14 +542,14 @@
       "website": "https://www.sidecarsupperclub.com/events/2027/1/23/aaron-kelly"
     },
     {
-      "venue": "RocHaus",
-      "artist": "Starkill",
-      "date": "2027-01-23",
-      "time": "Check venue for showtime",
-      "description": "Live music in downtown West Dundee.",
-      "address": "96 W Main Street, West Dundee, IL 60118",
-      "distance": 12.44,
-      "website": "https://rochaus.com/shows-tickets/"
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "Bluegrass Sunday with River Valley Rangers trio",
+      "date": "2027-01-24",
+      "time": "4:00 PM",
+      "description": "Live music in downtown Batavia.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2025/11/2/bluegrass-sunday-danmh-t2lf3-8nhe4-d7wjh-j6yfc-gwzby-wajfn-xp65n-5dt8z"
     }
   ]
 }
