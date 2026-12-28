@@ -1,56 +1,6 @@
 {
-  "updated": "2026-12-27T05:28:19.471858-06:00",
+  "updated": "2026-12-28T05:36:56.275153-06:00",
   "events": [
-    {
-      "venue": "Club Arcada",
-      "artist": "Songs of Sinatra with Nick Pontarelli",
-      "date": "2026-12-27",
-      "time": "4:00 PM - 7:30 PM",
-      "description": "Live music at Club Arcada.",
-      "address": "105 E Main St, St. Charles, IL 60174, USA",
-      "distance": 0.48,
-      "website": "https://www.stcalliance.org/livemusic"
-    },
-    {
-      "venue": "Sidecar Supper Club & Beer Garden",
-      "artist": "Bluegrass Sunday",
-      "date": "2026-12-27",
-      "time": "4:00 PM",
-      "description": "Live bluegrass music.",
-      "address": "12 North River Street, Batavia, IL 60510",
-      "distance": 4.78,
-      "website": "https://www.sidecarsupperclub.com/events/2025/11/2/bluegrass-sunday-danmh-t2lf3-8nhe4-d7wjh-j6yfc-gwzby-wajfn-xp65n"
-    },
-    {
-      "venue": "The Venue",
-      "artist": "Pat Bergeson & Annie Sellick",
-      "date": "2026-12-27",
-      "time": "7:00 PM",
-      "description": "Live music in downtown Aurora.",
-      "address": "21 S Broadway Ave, Aurora, IL 60505",
-      "distance": 11.25,
-      "website": "https://www.eventbrite.com/e/pat-bergeson-annie-sellick-tickets-2003404399489?aff=odwdwdspacecraft"
-    },
-    {
-      "venue": "EvenFlow Music & Spirits",
-      "artist": "Open Jam | Every Tuesday",
-      "date": "2026-12-29",
-      "time": "8:00 PM",
-      "description": "Live music in downtown Geneva.",
-      "address": "302 W State St, Geneva, IL 60134",
-      "distance": 2.18,
-      "website": "https://www.evenflowmusic.com/shows/387393"
-    },
-    {
-      "venue": "EvenFlow Music & Spirits",
-      "artist": "The Boy Band Night + '90s Pop Nation",
-      "date": "2026-12-31",
-      "time": "9:00 PM",
-      "description": "NEW YEARS EVE PARTY!",
-      "address": "302 W State St, Geneva, IL 60134",
-      "distance": 2.18,
-      "website": "https://www.evenflowmusic.com/shows/394351"
-    },
     {
       "venue": "The Venue",
       "artist": "NYE with Toronzo Cannon - The 3Peat!",
@@ -60,16 +10,6 @@
       "address": "21 S Broadway Ave, Aurora, IL 60505",
       "distance": 11.25,
       "website": "https://www.eventbrite.com/e/nye-with-toronzo-cannon-the-3peat-tickets-2004012581578?aff=odwdwdspacecraft"
-    },
-    {
-      "venue": "EvenFlow Music & Spirits",
-      "artist": "Gallery",
-      "date": "2027-01-02",
-      "time": "8:00 PM",
-      "description": "Classic Rock Deep Cuts",
-      "address": "302 W State St, Geneva, IL 60134",
-      "distance": 2.18,
-      "website": "https://www.evenflowmusic.com/shows/397014"
     },
     {
       "venue": "The Venue",
@@ -112,16 +52,6 @@
       "website": "https://www.eventbrite.com/e/pete-ellman-big-band-with-brass-tracks-jazz-orchestra-tickets-2004484350652?aff=odwdwdspacecraft"
     },
     {
-      "venue": "EvenFlow Music & Spirits",
-      "artist": "Open Jam | Every Tuesday",
-      "date": "2027-01-05",
-      "time": "8:00 PM",
-      "description": "Live music in downtown Geneva.",
-      "address": "302 W State St, Geneva, IL 60134",
-      "distance": 2.18,
-      "website": "https://www.evenflowmusic.com/shows/396570"
-    },
-    {
       "venue": "The Venue",
       "artist": "Roots & Thirds w Shawn Maxwell feat. Youth Jazz Ensemble of DuPage",
       "date": "2027-01-07",
@@ -130,16 +60,6 @@
       "address": "21 S Broadway Ave, Aurora, IL 60505",
       "distance": 11.25,
       "website": "https://www.eventbrite.com/e/roots-thirds-w-shawn-maxwell-feat-youth-jazz-ensemble-of-dupage-tickets-2002727294249?aff=odwdwdspacecraft"
-    },
-    {
-      "venue": "EvenFlow Music & Spirits",
-      "artist": "Dueling Pianos",
-      "date": "2027-01-08",
-      "time": "8:00 PM",
-      "description": "Music, Comedy and Requests",
-      "address": "302 W State St, Geneva, IL 60134",
-      "distance": 2.18,
-      "website": "https://www.evenflowmusic.com/shows/394343"
     },
     {
       "venue": "The Venue",
@@ -222,16 +142,6 @@
       "website": "https://www.eventbrite.com/e/pete-ellman-big-band-with-batavia-barrington-high-school-tickets-2002719110772?aff=odwdwdspacecraft"
     },
     {
-      "venue": "EvenFlow Music & Spirits",
-      "artist": "Open Jam | Every Tuesday",
-      "date": "2027-01-12",
-      "time": "8:00 PM",
-      "description": "Live music in downtown Geneva.",
-      "address": "302 W State St, Geneva, IL 60134",
-      "distance": 2.18,
-      "website": "https://www.evenflowmusic.com/shows/396571"
-    },
-    {
       "venue": "Sidecar Supper Club & Beer Garden",
       "artist": "Hootenanny Acoustic Jam",
       "date": "2027-01-12",
@@ -240,26 +150,6 @@
       "address": "12 North River Street, Batavia, IL 60510",
       "distance": 4.78,
       "website": "https://www.sidecarsupperclub.com/events/2026/10/13/hootenanny-acoustic-jam-bjy3e-yb57e"
-    },
-    {
-      "venue": "EvenFlow Music & Spirits",
-      "artist": "PBJ",
-      "date": "2027-01-14",
-      "time": "8:00 PM",
-      "description": "Classic Vinyl Hits | Every 2nd & 4th Thursday",
-      "address": "302 W State St, Geneva, IL 60134",
-      "distance": 2.18,
-      "website": "https://www.evenflowmusic.com/shows/396578"
-    },
-    {
-      "venue": "EvenFlow Music & Spirits",
-      "artist": "Killing Me Smalls + ChiTown Popes",
-      "date": "2027-01-15",
-      "time": "7:00 PM",
-      "description": "'90s, '00s Alt Rock + High-Energy Rock, Pop",
-      "address": "302 W State St, Geneva, IL 60134",
-      "distance": 2.18,
-      "website": "https://www.evenflowmusic.com/shows/396568"
     },
     {
       "venue": "The Venue",
@@ -280,16 +170,6 @@
       "address": "12 North River Street, Batavia, IL 60510",
       "distance": 4.78,
       "website": "https://www.sidecarsupperclub.com/events/2027/1/15/rob-zoe-hynes"
-    },
-    {
-      "venue": "EvenFlow Music & Spirits",
-      "artist": "The Sociables",
-      "date": "2027-01-16",
-      "time": "8:00 PM",
-      "description": "Live music in downtown Geneva.",
-      "address": "302 W State St, Geneva, IL 60134",
-      "distance": 2.18,
-      "website": "https://www.evenflowmusic.com/shows/397016"
     },
     {
       "venue": "The Venue",
@@ -332,16 +212,6 @@
       "website": "https://www.eventbrite.com/e/pete-ellman-big-band-with-metea-valley-high-school-prospect-high-school-tickets-2002719220099?aff=odwdwdspacecraft"
     },
     {
-      "venue": "EvenFlow Music & Spirits",
-      "artist": "Open Jam | Every Tuesday",
-      "date": "2027-01-19",
-      "time": "8:00 PM",
-      "description": "Live music in downtown Geneva.",
-      "address": "302 W State St, Geneva, IL 60134",
-      "distance": 2.18,
-      "website": "https://www.evenflowmusic.com/shows/396572"
-    },
-    {
       "venue": "The Venue",
       "artist": "Roots & Thirds w Shawn Maxwell feat. Minooka High School Jazz Band",
       "date": "2027-01-21",
@@ -350,16 +220,6 @@
       "address": "21 S Broadway Ave, Aurora, IL 60505",
       "distance": 11.25,
       "website": "https://www.eventbrite.com/e/roots-thirds-w-shawn-maxwell-feat-minooka-high-school-jazz-band-tickets-2002727513906?aff=odwdwdspacecraft"
-    },
-    {
-      "venue": "EvenFlow Music & Spirits",
-      "artist": "The Spazmatics",
-      "date": "2027-01-22",
-      "time": "8:00 PM",
-      "description": "'80s New Wave",
-      "address": "302 W State St, Geneva, IL 60134",
-      "distance": 2.18,
-      "website": "https://www.evenflowmusic.com/shows/397017"
     },
     {
       "venue": "The Venue",
@@ -380,16 +240,6 @@
       "address": "12 North River Street, Batavia, IL 60510",
       "distance": 4.78,
       "website": "https://www.sidecarsupperclub.com/events/2027/1/22/rob-lytle"
-    },
-    {
-      "venue": "EvenFlow Music & Spirits",
-      "artist": "The Petty Nicks Fix",
-      "date": "2027-01-23",
-      "time": "8:00 PM",
-      "description": "The best of Tom Petty & Stevie Nicks",
-      "address": "302 W State St, Geneva, IL 60134",
-      "distance": 2.18,
-      "website": "https://www.evenflowmusic.com/shows/398928"
     },
     {
       "venue": "The Venue",
@@ -440,16 +290,6 @@
       "address": "21 S Broadway Ave, Aurora, IL 60505",
       "distance": 11.25,
       "website": "https://www.eventbrite.com/e/pete-ellman-big-band-with-blackhawk-middle-school-kaneland-high-school-tickets-2002719917184?aff=odwdwdspacecraft"
-    },
-    {
-      "venue": "EvenFlow Music & Spirits",
-      "artist": "Open Jam | Every Tuesday",
-      "date": "2027-01-26",
-      "time": "8:00 PM",
-      "description": "Live music in downtown Geneva.",
-      "address": "302 W State St, Geneva, IL 60134",
-      "distance": 2.18,
-      "website": "https://www.evenflowmusic.com/shows/396573"
     },
     {
       "venue": "Sidecar Supper Club & Beer Garden",
