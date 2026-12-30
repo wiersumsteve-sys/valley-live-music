@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-29T05:37:16.150419-06:00",
+  "updated": "2026-12-30T05:31:47.786854-06:00",
   "events": [
     {
-      "venue": "EvenFlow Music & Spirits",
-      "artist": "Open Jam | Every Tuesday",
-      "date": "2026-12-29",
+      "venue": "Arcada Theatre",
+      "artist": "Bodeans",
+      "date": "2026-12-30",
+      "time": "7:30 PM",
+      "description": "Live music at Arcada Theatre.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "The House Pub",
+      "artist": "Open Mic",
+      "date": "2026-12-30",
       "time": "8:00 PM",
-      "description": "Live music in downtown Geneva.",
-      "address": "302 W State St, Geneva, IL 60134",
-      "distance": 2.18,
-      "website": "https://www.evenflowmusic.com/shows/387393"
+      "description": "Live music at The House Pub.",
+      "address": "16 S Riverside Ave, St. Charles, IL 60174, USA",
+      "distance": 0.49,
+      "website": "https://www.stcalliance.org/livemusic"
     },
     {
       "venue": "EvenFlow Music & Spirits",
@@ -32,6 +42,96 @@
       "website": "https://www.eventbrite.com/e/nye-with-toronzo-cannon-the-3peat-tickets-2004012581578?aff=odwdwdspacecraft"
     },
     {
+      "venue": "Club Arcada",
+      "artist": "New Year's Eve Lunch and Show with Sam Savage",
+      "date": "2027-01-01",
+      "time": "12:45 PM",
+      "description": "Live music at Club Arcada.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "The Evergreen Pub and Grill",
+      "artist": "DJ Zapped",
+      "date": "2027-01-01",
+      "time": "6:30 PM",
+      "description": "Live music at The Evergreen Pub and Grill.",
+      "address": "1400 W Main St, St. Charles, IL 60174, USA",
+      "distance": 1.35,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "St. Charles Motorcycle Museum",
+      "artist": "DJ Rocket",
+      "date": "2027-01-01",
+      "time": "7:00 PM",
+      "description": "Live music at St. Charles Motorcycle Museum.",
+      "address": "1317 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.37,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Hunt House Creative Arts Center",
+      "artist": "Open Mic",
+      "date": "2027-01-01",
+      "time": "7:00 PM",
+      "description": "Live music at Hunt House Creative Arts Center.",
+      "address": "113 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.47,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Arcada Theatre",
+      "artist": "New Year's Eve Party with Infinity",
+      "date": "2027-01-01",
+      "time": "8:00 PM",
+      "description": "Live music at Arcada Theatre.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Rock 'N Ravioli",
+      "artist": "Prohibition Bar Blues with Downtown Charlie Brown",
+      "date": "2027-01-01",
+      "time": "9:00 PM",
+      "description": "Live music at Rock 'N Ravioli.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Pollyanna Brewing & Distilling",
+      "artist": "Terry Byrne",
+      "date": "2027-01-02",
+      "time": "3:00 PM - 5:00 PM",
+      "description": "Live music at Pollyanna Brewing & Distilling.",
+      "address": "106 S Riverside Ave, St. Charles, IL 60174, USA",
+      "distance": 0.52,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Brother Chimp Brewing",
+      "artist": "Vinny Galto and Dylan Wagner",
+      "date": "2027-01-02",
+      "time": "7:00 PM - 9:00 PM",
+      "description": "Live music at Brother Chimp Brewing.",
+      "address": "303 N 4th St Ste A, St. Charles, IL 60174, USA",
+      "distance": 0.65,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Arcada Theatre",
+      "artist": "The Procrastinators Ball with Mr. Blotto",
+      "date": "2027-01-02",
+      "time": "8:00 PM",
+      "description": "Live music at Arcada Theatre.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
       "venue": "EvenFlow Music & Spirits",
       "artist": "Gallery",
       "date": "2027-01-02",
@@ -52,6 +152,26 @@
       "website": "https://www.eventbrite.com/e/rocks-off-rolling-stones-tribute-tickets-2005466174313?aff=odwdwdspacecraft"
     },
     {
+      "venue": "Club Arcada",
+      "artist": "Jonny Lyons & The Pride",
+      "date": "2027-01-02",
+      "time": "8:30 PM",
+      "description": "Live music at Club Arcada.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Rock 'N Ravioli",
+      "artist": "Epic Dueling Pianos",
+      "date": "2027-01-02",
+      "time": "8:30 PM",
+      "description": "Live music at Rock 'N Ravioli.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
       "venue": "Sidecar Supper Club & Beer Garden",
       "artist": "Uncharted Waters",
       "date": "2027-01-02",
@@ -60,6 +180,26 @@
       "address": "12 North River Street, Batavia, IL 60510",
       "distance": 4.78,
       "website": "https://www.sidecarsupperclub.com/events/2027/1/2/unchartered-waters"
+    },
+    {
+      "venue": "The House Pub",
+      "artist": "Covington Groove",
+      "date": "2027-01-02",
+      "time": "9:30 PM",
+      "description": "Live music at The House Pub.",
+      "address": "16 S Riverside Ave, St. Charles, IL 60174, USA",
+      "distance": 0.49,
+      "website": "https://www.stcalliance.org/livemusic"
+    },
+    {
+      "venue": "Club Arcada",
+      "artist": "Songs of Sinatra with Tony Ocean",
+      "date": "2027-01-03",
+      "time": "4:00 PM - 7:30 PM",
+      "description": "Live music at Club Arcada.",
+      "address": "105 E Main St, St. Charles, IL 60174, USA",
+      "distance": 0.48,
+      "website": "https://www.stcalliance.org/livemusic"
     },
     {
       "venue": "Sidecar Supper Club & Beer Garden",
@@ -410,6 +550,36 @@
       "address": "302 W State St, Geneva, IL 60134",
       "distance": 2.18,
       "website": "https://www.evenflowmusic.com/shows/396579"
+    },
+    {
+      "venue": "EvenFlow Music & Spirits",
+      "artist": "ARRA",
+      "date": "2027-01-29",
+      "time": "8:00 PM",
+      "description": "Classic Rock",
+      "address": "302 W State St, Geneva, IL 60134",
+      "distance": 2.18,
+      "website": "https://www.evenflowmusic.com/shows/396569"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "Hot Like Mars",
+      "date": "2027-01-29",
+      "time": "8:00 PM",
+      "description": "Live music in downtown Aurora.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/hot-like-mars-tickets-2005781812395?aff=odwdwdspacecraft"
+    },
+    {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "Pete Jive",
+      "date": "2027-01-29",
+      "time": "9:00 PM",
+      "description": "Live music in downtown Batavia.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2027/1/29/pete-jive"
     }
   ]
 }
