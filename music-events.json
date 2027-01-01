@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-31T05:36:33.103646-06:00",
+  "updated": "2027-01-01T05:34:34.986361-06:00",
   "events": [
-    {
-      "venue": "EvenFlow Music & Spirits",
-      "artist": "The Boy Band Night + '90s Pop Nation",
-      "date": "2026-12-31",
-      "time": "9:00 PM",
-      "description": "NEW YEARS EVE PARTY!",
-      "address": "302 W State St, Geneva, IL 60134",
-      "distance": 2.18,
-      "website": "https://www.evenflowmusic.com/shows/394351"
-    },
-    {
-      "venue": "The Venue",
-      "artist": "NYE with Toronzo Cannon - The 3Peat!",
-      "date": "2026-12-31",
-      "time": "9:30 PM",
-      "description": "Live music in downtown Aurora.",
-      "address": "21 S Broadway Ave, Aurora, IL 60505",
-      "distance": 11.25,
-      "website": "https://www.eventbrite.com/e/nye-with-toronzo-cannon-the-3peat-tickets-2004012581578?aff=odwdwdspacecraft"
-    },
     {
       "venue": "Club Arcada",
       "artist": "New Year's Eve Lunch and Show with Sam Savage",
@@ -600,6 +580,26 @@
       "address": "12 North River Street, Batavia, IL 60510",
       "distance": 4.78,
       "website": "https://www.sidecarsupperclub.com/events/2027/1/30/marques-morel"
+    },
+    {
+      "venue": "Sidecar Supper Club & Beer Garden",
+      "artist": "Bluegrass Sunday with Humbletown",
+      "date": "2027-01-31",
+      "time": "4:00 PM",
+      "description": "Live music in downtown Batavia.",
+      "address": "12 North River Street, Batavia, IL 60510",
+      "distance": 4.78,
+      "website": "https://www.sidecarsupperclub.com/events/2025/11/2/bluegrass-sunday-danmh-t2lf3-8nhe4-d7wjh-j6yfc-gwzby-wajfn-xp65n-z8bdp"
+    },
+    {
+      "venue": "The Venue",
+      "artist": "Great Moments in Vinyl: INXS",
+      "date": "2027-01-31",
+      "time": "7:00 PM",
+      "description": "Live music in downtown Aurora.",
+      "address": "21 S Broadway Ave, Aurora, IL 60505",
+      "distance": 11.25,
+      "website": "https://www.eventbrite.com/e/great-moments-in-vinyl-inxs-tickets-2005467679816?aff=odwdwdspacecraft"
     }
   ]
 }
